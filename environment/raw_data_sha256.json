@@ -1,0 +1,90 @@
+{
+  "topic_id": "study",
+  "generated_utc": "2026-12-11T09:56:29Z",
+  "core_files_count": 16,
+  "cdrh_pdf_count": 1009,
+  "cdrh_pdf_mb": 541.43,
+  "total_mb": 553.31,
+  "files": [
+    {
+      "rel_path": "primary/openfda_rt17_510k_all.json.gz",
+      "bytes": 282265,
+      "sha256": "e5ec501cad2aac665fed625ec5dc5d18d5e35b6b98dedabe63698f9f21e144ef"
+    },
+    {
+      "rel_path": "primary/openfda_rt17_classification.json",
+      "bytes": 60580,
+      "sha256": "506b6ec4ab309f1bbb36b7b9deaf705e02a5c27e4750eb98bfe8aa05bef30f4e"
+    },
+    {
+      "rel_path": "primary/openfda_rt17_maude_all.json.gz",
+      "bytes": 1971795,
+      "sha256": "35b03bb7e07ae9ab1db98888632da34e3fe256a2ac2ca2a4f8ea555eb850a78f"
+    },
+    {
+      "rel_path": "primary/openfda_rt17_maude_summary_deaths_and_pilot.json.gz",
+      "bytes": 232149,
+      "sha256": "44cf4cf411e995414a51eecea939edd0f13499211f30d2c0f4b8440ce1b65c47"
+    },
+    {
+      "rel_path": "primary/openfda_rt17_recalls_all.json.gz",
+      "bytes": 1770882,
+      "sha256": "e7967d9f0ee339b668e485a184e498dd25a391c860b766ee03160e3dd5d807f1"
+    },
+    {
+      "rel_path": "primary/openfda_rt_enforcement_all.json.gz",
+      "bytes": 410490,
+      "sha256": "87a2840f4e19630102621d309a852ad68d2fd1d8076ace8a53777d1b530c19f5"
+    },
+    {
+      "rel_path": "primary/sample_cdrh_510k_summary_pdfs/K250780_QKB.pdf",
+      "bytes": 547516,
+      "sha256": "d442ebf22c15563ddf6bf7e4051b005c540842c7e282a39cdff7c56f30080ffd"
+    },
+    {
+      "rel_path": "primary/sample_cdrh_510k_summary_pdfs/K250986_LHN.pdf",
+      "bytes": 2545586,
+      "sha256": "0762d711e0a3cdbc527b417a36d5475f316507fa3924368760b95f04f631bb0f"
+    },
+    {
+      "rel_path": "primary/sample_cdrh_510k_summary_pdfs/K251037_JAQ.pdf",
+      "bytes": 2699711,
+      "sha256": "a5688837485325cae8ddbdc8296f29e550316f37ef66df16c87465270c62c8ac"
+    },
+    {
+      "rel_path": "primary/sample_cdrh_510k_summary_pdfs/K252919_IYE.pdf",
+      "bytes": 415845,
+      "sha256": "f5dd300837581ba29be7d2841a29abb00113a440f752873e09fc3f097c6cdb4c"
+    },
+    {
+      "rel_path": "primary/sample_cdrh_510k_summary_pdfs/K253091_MUJ.pdf",
+      "bytes": 439221,
+      "sha256": "520abfd590ad651e65a6741c2d8e2445205df668b47af8c3ab03329ee824c37b"
+    },
+    {
+      "rel_path": "validation/health_canada_rt_recalls_all.json.gz",
+      "bytes": 2538,
+      "sha256": "96ac0981eab31a41669484cc6f386a4c2e6d09cafd574aade59309cc58ffe997"
+    },
+    {
+      "rel_path": "validation/health_canada_rt_recalls_search.html",
+      "bytes": 39371,
+      "sha256": "baf4d82ae274909b235ca9cef21c5e52ceb11bb5ecc2852b7fcb974045ec301f"
+    },
+    {
+      "rel_path": "validation/pubmed_roils_and_prior_art.json",
+      "bytes": 16151,
+      "sha256": "6b5575f5b0bc28c2bffdcbb2a473da10c3aa223ed7f7a843d92e8f62cff14303"
+    },
+    {
+      "rel_path": "validation/uk_mhra_rt_alerts_all.json",
+      "bytes": 426704,
+      "sha256": "645ba34406fbf0c708b8d3c6cdec8a8ed384a51d67091460be473d0733b6e9b4"
+    },
+    {
+      "rel_path": "validation/uk_mhra_rt_full_details.json.gz",
+      "bytes": 19146,
+      "sha256": "2bab03ad985921091ff38e7d473528a430811e4c12c15b1b02aa9bef773efc5a"
+    }
+  ]
+}

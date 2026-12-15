@@ -1,0 +1,95 @@
+pair_type,manufacturer,shared_families,n_shared_tokens,agency_a_id,agency_a_pub_date,agency_a_device,agency_b_id,agency_b_init_date,agency_b_pub_date,delta_fda_pub_minus_a_days,delta_fda_init_minus_a_days
+UK_MHRA_vs_US_FDA,Brainlab,Brainlab_RT,10,2015/011/020/292/016,2015-12-29,Brainlab,72804,2015-11-05,2016-01-14,16,-54
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,8,2018/006/011/701/006,2018-06-20,RayStation,80515,2018-06-06,2018-07-26,36,-14
+UK_MHRA_vs_US_FDA,IBA / Ion Beam Applications,IBA_Proton,7,2017/004/028/601/005,2017-05-08,Stealth Chamber,77301,2017-04-26,2017-06-02,25,-12
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,7,2019/012/020/291/002,2019-12-30,"RayStation 4.0, RayStation 4.3 (InverseArc), RayStation 4.5, RayStation 4.7, RayStation 4.",84508,2019-11-18,2019-12-23,-7,-42
+UK_MHRA_vs_US_FDA,Accuray / TomoTherapy,Accuray_Tomo_Radixact,7,2017/011/023/701/011,2017-11-28,TomoTherapy Treatment System,78686,2017-11-17,2017-12-26,28,-11
+UK_MHRA_vs_US_FDA,Siemens Healthineers,Siemens_RT,7,2020/007/030/601/001,2020-11-30,"syngo.via RT Image Suite, feature: Patient marking",86185,2020-08-19,2020-09-23,-68,-103
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,6,2020/003/005/291/001,2020-03-09,RayStation,85065,2020-02-20,2020-03-10,1,-18
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,6,2016/010/013/701/014,2016-10-25,RayStation,75633,2016-10-11,2016-12-07,43,-14
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,6,2017/001/020/701/014,2017-01-30,RayStation,76342,2017-01-18,2017-04-12,72,-12
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,5,2017/011/027/701/008,2017-12-05,RayStation,78900,2017-07-17,2018-01-17,43,-141
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,5,2019/011/020/291/004,2019-11-25,RayStation,85255,2020-03-04,2020-03-26,122,100
+UK_MHRA_vs_US_FDA,IBA / Ion Beam Applications,IBA_Proton,5,2018/012/010/487/018,2018-12-18,Proteus 235,81807,2018-12-12,2019-01-08,21,-6
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Brachy_Other;Elekta_Brachy_Oncentra,5,2017/008/010/701/014,2017-08-14,Oncentra Brachy 4.5,78087,2017-08-10,2017-10-26,73,-4
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,5,2016/007/004/291/012,2016-07-11,RayStation,75173,2016-09-01,2016-10-04,85,52
+UK_MHRA_vs_US_FDA,Brainlab,Brainlab_RT,5,2015/010/006/292/019,2015-12-29,iPlan RT Image (below v.4.1.2),74265,2016-05-04,2016-06-08,162,127
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,5,2016/006/001/291/009,2016-06-06,RayStation,74750,2016-05-30,2016-10-13,129,-7
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Brachy_Oncentra,5,2015/012/017/292/001,2015-12-21,Oncentra external beam,72869,2015-12-18,2016-01-07,17,-3
+UK_MHRA_vs_US_FDA,Siemens Healthineers,Siemens_RT,5,2018/003/009/601/008,2018-03-26,"Primus, Oncor",79766,2018-02-14,2018-04-17,22,-40
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,5,2018/002/001/000/008,2018-02-06,RayStation,79582,2018-01-26,2018-03-29,51,-11
+UK_MHRA_vs_US_FDA,IBA / Ion Beam Applications,IBA_Proton,5,2022/002/014/291/017,2022-02-22,"ProteusPLUS, ProteusONE",89731,2022-02-15,2022-03-10,16,-7
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,5,2020/011/018/291/012,2020-11-30,"RayStation 4.0, RayStation 4.5, RayStation 4.7, RayStation 5.0, RayStation 6.0, RayStation",86668,2020-10-08,2020-11-20,-10,-53
+UK_MHRA_vs_US_FDA,Brainlab,Brainlab_RT,5,2019/003/026/701/002,2019-04-01,RT Elements,82601,2019-03-11,2019-04-21,20,-21
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Monaco_TPS,4,2020/004/007/291/004,2020-04-14,Monaco RTP System,85425,2020-04-16,2020-04-29,15,2
+UK_MHRA_vs_US_FDA,Varian Medical Systems,Varian_TrueBeam_Edge,4,2018/008/023/291/001,2018-08-28,TrueBeam® & EDGE™ Radiotherapy Delivery Systems,81010,2018-08-20,2018-10-01,34,-8
+UK_MHRA_vs_US_FDA,Accuray / TomoTherapy,Accuray_CyberKnife,4,2018/008/031/701/018,2018-09-10,CyberKnife®,81352,2018-09-26,2018-11-08,59,16
+UK_MHRA_vs_US_FDA,Siemens Healthineers,Siemens_RT,4,2017/002/002/601/001,2017-02-13,Radiotherapy,76454,2017-01-25,2017-02-16,3,-19
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,4,2016/002/012/701/010,2016-02-23,RaySearch Laboratories,74618,2016-07-01,2016-07-15,143,129
+UK_MHRA_vs_US_FDA,Accuray / TomoTherapy,Accuray_CyberKnife,4,2019/004/016/701/005,2019-04-23,CyberKnife Treatment Delivery System,82664,2018-04-10,2019-06-01,39,-378
+UK_MHRA_vs_US_FDA,Siemens Healthineers,Siemens_RT,4,2020/002/017/601/008,2020-02-24,ARTISTE MV Systems; ONCOR; PRIMUS; MEVATRON,85161,2020-02-18,2020-04-07,43,-6
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,4,2018/009/025/701/011,2018-10-01,RayStation,81269,2018-09-21,2018-10-30,29,-10
+UK_MHRA_vs_US_FDA,Siemens Healthineers,Siemens_RT,4,2019/003/020/601/011,2019-03-25,ARTISTE; ONCOR; PRIMUS,82605,2019-03-20,2019-04-19,25,-5
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,4,2016/009/020/701/001,2016-09-26,RaySearch Laboratories,75731,2016-11-09,2016-12-08,73,44
+UK_MHRA_vs_US_FDA,Accuray / TomoTherapy,Accuray_CyberKnife,4,2021/003/008/487/012,2021-03-15,CyberKnife Treatment Delivery System,87439,2021-02-26,2021-03-17,2,-17
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Monaco_TPS,3,2019/011/020/701/014,2019-11-25,Monaco RTP System,84330,2019-11-22,2019-12-12,17,-3
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Unity_MRL,3,2019/005/007/487/010,2020-05-18,Elekta Unity,85620,2019-12-18,2020-06-30,43,-152
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_MOSAIQ_OIS,3,2017/006/016/701/002,2017-06-26,MOSAIQ,77559,2017-06-21,2017-06-27,1,-5
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Monaco_TPS,3,2019/009/002/701/027,2019-09-09,Monaco RTP System,83273,2019-07-03,2019-07-27,-44,-68
+UK_MHRA_vs_US_FDA,Varian Medical Systems,Varian_Eclipse_ARIA,3,2018/012/031/291/006,2019-01-07,Eclipse™ Treatment Planning System,81912,2018-12-26,2019-01-24,17,-12
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_MOSAIQ_OIS,3,2018/008/002/291/048,2018-08-07,MOSAIQ,80764,2018-08-03,2018-08-23,16,-4
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_MOSAIQ_OIS,3,2021/008/031/291/004,2021-09-06,MOSAIQ,88599,2021-09-02,2021-09-29,23,-4
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Monaco_TPS,3,2019/007/004701/024,2019-07-08,Monaco RTP System,82072,2019-02-08,2019-02-27,-131,-150
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_GammaKnife,3,2018/011/023/487/004,2018-12-04,Leksell GammaPlan®,82662,2018-06-27,2019-05-23,170,-160
+UK_MHRA_vs_US_FDA,IBA / Ion Beam Applications,IBA_Proton,3,2018/002/016/291/013,2018-02-26,ProteusPLUS and proteusONE,79228,2017-10-19,2018-03-08,10,-130
+UK_MHRA_vs_US_FDA,Brainlab,Brainlab_RT,3,2020/009/024/487/008,2020-09-28,ExacTrac Dynamic,87395,2021-03-01,2021-03-08,161,154
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Monaco_TPS,3,2017/001/006/701/006,2017-01-16,Monaco ® RTP System,76028,2016-12-21,2017-01-11,-5,-26
+UK_MHRA_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,3,2019/010/028/487/039,2019-11-04,RaySearch Laboratories AB,83152,2017-11-20,2019-07-03,-124,-714
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Monaco_TPS,2,2021/009/010/291/003,2021-09-20,Monaco,88451,2021-07-26,2021-09-02,-18,-56
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_MOSAIQ_OIS,2,2016/007/013/299/003,2016-07-18,Radiotherapy,75853,2016-12-02,2016-12-09,144,137
+UK_MHRA_vs_US_FDA,Varian Medical Systems,Varian_TrueBeam_Edge,2,2016/007/008/701/001,2016-07-18,TrueBeam® & EDGE™ Radiotherapy Delivery Systems,74607,2016-06-30,2016-08-25,38,-18
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_LINAC_Platform,2,2017/011/008/228/006,2017-11-13,Agility 3.2,78663,2017-11-20,2018-02-26,105,7
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Brachy_Oncentra,2,2019/011/018/701/001,2019-11-25,Flexitron HDR – Flexitron Cobalt-60,84371,2019-11-18,2020-01-02,38,-7
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Unity_MRL,2,2019/003/004/291/010,2019-03-11,Elekta Unity,81886,2019-01-04,2019-01-09,-61,-66
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Unity_MRL,2,2019/004/002/291/005,2019-04-08,Elekta Unity,82384,2019-03-12,2019-04-08,0,-27
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_MOSAIQ_OIS,2,2018/011/030/701/016,2018-12-10,MOSAIQ,81705,2018-12-04,2018-12-27,17,-6
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Monaco_TPS,2,2016/011/001/701/002,2016-11-07,Monaco RTP System,75303,2016-09-29,2016-10-13,-25,-39
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_LINAC_Platform,2,2019/006/024/701/019,2019-07-04,HexaPOD evo RT System,83180,2019-06-19,2019-08-09,36,-15
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_MOSAIQ_OIS,2,2015/012/007/291/009,2015-12-14,MOSAIQ,72725,2015-11-24,2015-12-17,3,-20
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_MOSAIQ_OIS,2,2017/006/029/701/040,2017-07-31,MOSAIQ,77758,2017-06-30,2017-09-06,37,-31
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Brachy_Other;Elekta_Brachy_Oncentra,2,2021/010/014/579/015,2021-10-19,Oncentra Brachy,88860,2021-10-13,2021-10-28,9,-6
+UK_MHRA_vs_US_FDA,Siemens Healthineers,Siemens_RT,2,2017/001/005/601/001,2017-01-09,syngo RT Oncologist,76459,2017-01-25,2017-03-09,59,16
+UK_MHRA_vs_US_FDA,Brainlab,Brainlab_RT,2,2018/002/007/291/009,2018-02-12,ExacTrac,78488,2017-11-03,2017-11-28,-76,-101
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_MOSAIQ_OIS,2,2016/006/010/299/001,2016-06-13,MOSAIQ,74378,2016-06-17,2016-06-27,14,4
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Unity_MRL,2,2019/006/018/701/017,2019-06-24,Elekta Unity,83692,2019-09-04,2019-09-25,93,72
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Monaco_TPS,2,2016/009/028/701/005,2016-10-03,Monaco RTP System,75664,2016-11-03,2016-11-25,53,31
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_MOSAIQ_OIS,2,2016/011/028/701/004,2016-12-05,MOSAIQ®,74668,2016-07-15,2016-07-27,-131,-143
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Monaco_TPS,2,2016/011/014/701/006,2016-11-21,Monaco RTP System,75718,2016-11-17,2016-11-28,7,-4
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Monaco_TPS,2,2016/008/017/701/008,2016-08-22,Monaco RTP System,74164,2016-05-18,2016-06-02,-81,-96
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_Monaco_TPS,2,2016/005/013/701/008,2016-05-23,Monaco RTP System,74961,2016-08-18,2016-09-01,101,87
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,Elekta_LINAC_Platform,1,2021/009/015/487/008,2021-09-20,Digital Linear Accelerator,88771,2021-09-28,2021-10-14,24,8
+UK_MHRA_vs_US_FDA,Siemens Healthineers,Siemens_RT,1,2016/008/005/601/014,2016-08-17,syngo RT Therapist TM,75113,2016-07-26,2016-09-23,37,-22
+UK_MHRA_vs_US_FDA,IBA / Ion Beam Applications,IBA_Proton,1,2021/006/011/487/004,2021-06-21,"ProteusPLUS, ONE",88196,2021-05-26,2021-07-28,37,-26
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,,5,2017/009/022/701/017,2017-10-02,Elekta,78665,2017-09-01,2017-12-13,72,-31
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,,2,2017/011/008/228/005,2017-11-13,Integrity,79182,2017-11-08,2018-02-21,100,-5
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,,2,2018/004/017/291/014,2018-12-18,Jaundice Meter,81785,2018-12-13,2019-02-08,52,-5
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,,2,2016/008/004/701/012,2016-08-17,Elekta,76085,2016-12-23,2017-01-10,146,128
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,,2,2015/010/015/181/003,2015-10-23,IMPAC Medical Systems,72223,2015-08-31,2015-10-16,-7,-53
+UK_MHRA_vs_US_FDA,Elekta / Nucletron,,2,2015/008/028/291/029,2015-09-04,XiO RTP system,72801,2015-12-09,2015-12-29,116,96
+Health_Canada_vs_US_FDA,Elekta / Nucletron,Elekta_Unity_MRL,4,/en/alert-recall/elekta-unity-philips-marlin-software-2020-05-01,2020-05-01,"Elekta Unity, Philips Marlin Software (2020-05-01)",85620,2019-12-18,2020-06-30,60,-135
+Health_Canada_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,4,RA-63986,2022-03-17,Raystation 4-11b,89631,2021-12-30,2022-03-08,-9,-77
+Health_Canada_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,3,/en/alert-recall/raystation-and-rayplan-2018-06-29,2018-06-29,RayStation and RayPlan (2018-06-29),80515,2018-06-06,2018-07-26,27,-23
+Health_Canada_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,3,/en/alert-recall/raystation-rayplan-2019-11-18,2019-11-18,RayStation & RayPlan (2019-11-18),84508,2019-11-18,2019-12-23,35,0
+Health_Canada_vs_US_FDA,Varian Medical Systems,Varian_TrueBeam_Edge,3,/en/alert-recall/truebeam-truebeam-stx-and-truebeam-edge-2018-08-22,2018-08-22,"TrueBeam, TrueBeam STx, and TrueBeam Edge (2018-08-22)",81010,2018-08-20,2018-10-01,40,-2
+Health_Canada_vs_US_FDA,Accuray / TomoTherapy,Accuray_CyberKnife,2,/en/alert-recall/cyberknife-vsi-robotic-radiosurgery-system-2019-04-12,2019-04-12,Cyberknife VSI Robotic Radiosurgery System (2019-04-12),81352,2018-09-26,2018-11-08,-155,-198
+Health_Canada_vs_US_FDA,Elekta / Nucletron,Elekta_Unity_MRL,2,/en/alert-recall/elekta-unity-2019-06-12,2019-06-12,Elekta UNITY (2019-06-12),81886,2019-01-04,2019-01-09,-154,-159
+Health_Canada_vs_US_FDA,Elekta / Nucletron,Elekta_Unity_MRL,2,/en/alert-recall/elekta-unity-2019-07-16,2019-07-16,ELEKTA UNITY (2019-07-16),82384,2019-03-12,2019-04-08,-99,-126
+Health_Canada_vs_US_FDA,Elekta / Nucletron,Brachy_Other;Elekta_Brachy_Oncentra,2,RA-63525,2021-11-03,ONCENTRA EXTERNAL BEAM / ONCENTRA BRACHY,88860,2021-10-13,2021-10-28,-6,-21
+Health_Canada_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,2,/en/alert-recall/raystation-2020-03-04,2020-03-04,RayStation (2020-03-04),85065,2020-02-20,2020-03-10,6,-13
+Health_Canada_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,2,/en/alert-recall/raystation-2020-05-17,2020-05-17,RayStation (2020-05-17),85723,2020-05-18,2020-06-10,24,1
+Health_Canada_vs_US_FDA,Brainlab,Brainlab_RT,1,/en/alert-recall/exactrac-patient-positioning-system-2018-01-25,2018-01-25,ExacTrac Patient Positioning System (2018-01-25),78488,2017-11-03,2017-11-28,-58,-83
+Health_Canada_vs_US_FDA,Siemens Healthineers,Siemens_RT,1,/en/alert-recall/mevatron-linear-accelerators-2020-02-17,2020-02-17,Mevatron Linear Accelerators (2020-02-17),84795,2020-01-16,2020-02-21,4,-32
+Health_Canada_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,1,/en/alert-recall/raystation-2018-09-18,2018-09-18,RayStation (2018-09-18),81269,2018-09-21,2018-10-30,42,3
+Health_Canada_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,1,/en/alert-recall/raystation-2019-12-18,2019-12-18,RayStation (2019-12-18),81693,2018-11-12,2019-07-05,-166,-401
+Health_Canada_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,1,/en/alert-recall/raystation-and-rayplan-2018-01-26,2018-01-26,RayStation and RayPlan (2018-01-26),78900,2017-07-17,2018-01-17,-9,-193
+Health_Canada_vs_US_FDA,RaySearch Laboratories,RaySearch_RayStation,1,/en/alert-recall/raystation-rayplan-and-inversearc-10-2018-06-06,2018-06-06,"RayStation, RayPlan, and InverseArc 1.0 (2018-06-06)",79582,2018-01-26,2018-03-29,-69,-131
