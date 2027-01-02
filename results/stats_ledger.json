@@ -1,0 +1,1931 @@
+{
+  "schema_version": "dual_engine_verified_ledger",
+  "dual_engine_parity": {
+    "total_checks": 57,
+    "passed_checks": 57,
+    "separated_models_count": 0,
+    "max_abs_diff_aj_cif": 6.927791673660977e-14,
+    "max_abs_diff_cox_hr": 5.838533478907948e-08,
+    "max_abs_diff_maude_aor": 9.50407308408785e-10,
+    "checks": [
+      {
+        "check": "AJ_CIF_Init_Clean_SW_yr_3",
+        "r_value": 4.52708953260919,
+        "py_value": 4.52708953260919,
+        "abs_diff": 0.0,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Clean_SW_yr_5",
+        "r_value": 6.94449224263966,
+        "py_value": 6.944492242639661,
+        "abs_diff": 8.881784197001252e-16,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Clean_SW_yr_10",
+        "r_value": 8.83054474999739,
+        "py_value": 8.830544749997388,
+        "abs_diff": 1.7763568394002505e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Prior_SW_yr_3",
+        "r_value": 15.1388402654989,
+        "py_value": 15.138840265498969,
+        "abs_diff": 6.927791673660977e-14,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Prior_SW_yr_5",
+        "r_value": 19.0213055489145,
+        "py_value": 19.021305548914526,
+        "abs_diff": 2.4868995751603507e-14,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Prior_SW_yr_10",
+        "r_value": 20.7258245928978,
+        "py_value": 20.725824592897794,
+        "abs_diff": 7.105427357601002e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Clean_HW_yr_3",
+        "r_value": 4.46721246873291,
+        "py_value": 4.467212468732913,
+        "abs_diff": 2.6645352591003757e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Clean_HW_yr_5",
+        "r_value": 5.65103120434734,
+        "py_value": 5.65103120434734,
+        "abs_diff": 0.0,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Clean_HW_yr_10",
+        "r_value": 8.0292611434552,
+        "py_value": 8.029261143455203,
+        "abs_diff": 3.552713678800501e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Prior_HW_yr_3",
+        "r_value": 11.6947520760245,
+        "py_value": 11.694752076024475,
+        "abs_diff": 2.4868995751603507e-14,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Prior_HW_yr_5",
+        "r_value": 12.1902116312102,
+        "py_value": 12.190211631210195,
+        "abs_diff": 5.329070518200751e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Prior_HW_yr_10",
+        "r_value": 13.9045558071127,
+        "py_value": 13.904555807112699,
+        "abs_diff": 1.7763568394002505e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Clean_UI_yr_3",
+        "r_value": 0.632196298015899,
+        "py_value": 0.6321962980158988,
+        "abs_diff": 2.220446049250313e-16,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Clean_UI_yr_5",
+        "r_value": 0.824505204660659,
+        "py_value": 0.8245052046606591,
+        "abs_diff": 1.1102230246251565e-16,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Clean_UI_yr_10",
+        "r_value": 1.09005659191126,
+        "py_value": 1.090056591911265,
+        "abs_diff": 5.10702591327572e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Prior_UI_yr_3",
+        "r_value": 3.89480340578308,
+        "py_value": 3.894803405783087,
+        "abs_diff": 7.105427357601002e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Prior_UI_yr_5",
+        "r_value": 3.89480340578308,
+        "py_value": 3.894803405783087,
+        "abs_diff": 7.105427357601002e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Init_Prior_UI_yr_10",
+        "r_value": 4.49749768219687,
+        "py_value": 4.497497682196876,
+        "abs_diff": 6.217248937900877e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Vis_Clean_SW_yr_3",
+        "r_value": 4.68503362910372,
+        "py_value": 4.685033629103722,
+        "abs_diff": 1.7763568394002505e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Vis_Clean_SW_yr_5",
+        "r_value": 7.37890227801948,
+        "py_value": 7.378902278019482,
+        "abs_diff": 1.7763568394002505e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Vis_Clean_SW_yr_10",
+        "r_value": 9.37918575900439,
+        "py_value": 9.379185759004399,
+        "abs_diff": 8.881784197001252e-15,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Vis_Prior_SW_yr_3",
+        "r_value": 15.8455298148262,
+        "py_value": 15.845529814826175,
+        "abs_diff": 2.4868995751603507e-14,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Vis_Prior_SW_yr_5",
+        "r_value": 19.120498011401,
+        "py_value": 19.12049801140095,
+        "abs_diff": 4.973799150320701e-14,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "AJ_CIF_Vis_Prior_SW_yr_10",
+        "r_value": 20.4771132910682,
+        "py_value": 20.477113291068164,
+        "abs_diff": 3.552713678800501e-14,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "R_survfit_vs_cuminc_Init_Clean_SW_10y",
+        "r_value": 8.83054474999739,
+        "py_value": 8.83054474999739,
+        "abs_diff": 0.0,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "R_survfit_vs_cuminc_Init_Prior_SW_10y",
+        "r_value": 20.7258245928978,
+        "py_value": 20.7258245928978,
+        "abs_diff": 0.0,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "R_survfit_vs_cuminc_Vis_Clean_SW_10y",
+        "r_value": 9.37918575900439,
+        "py_value": 9.3791857590044,
+        "abs_diff": 1.0658141036401503e-14,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "R_survfit_vs_cuminc_Vis_Prior_SW_10y",
+        "r_value": 20.4771132910682,
+        "py_value": 20.4771132910682,
+        "abs_diff": 0.0,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "Cox_Official_SW_Init_Lineage_HR",
+        "r_value": 2.97434939140508,
+        "py_value": 2.9743493881666803,
+        "abs_diff": 3.2383997705665024e-09,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "Cox_Official_SW_Init_Lineage_SE",
+        "r_value": 0.320861750367827,
+        "py_value": 0.32080562263762513,
+        "abs_diff": 5.612773020186035e-05,
+        "tol": 0.0001,
+        "pass": true
+      },
+      {
+        "check": "Cox_Official_SW_Vis_Lineage_HR",
+        "r_value": 3.12835367051178,
+        "py_value": 3.128353666691968,
+        "abs_diff": 3.819812022243241e-09,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "Cox_Official_SW_Vis_Lineage_SE",
+        "r_value": 0.34052324426718,
+        "py_value": 0.34045540857001183,
+        "abs_diff": 6.783569716817262e-05,
+        "tol": 0.0001,
+        "pass": true
+      },
+      {
+        "check": "Cox_Any_Init_Lineage_HR",
+        "r_value": 2.865070419242,
+        "py_value": 2.865070422774844,
+        "abs_diff": 3.5328437952841796e-09,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "Cox_Any_Init_Lineage_SE",
+        "r_value": 0.18649114138572,
+        "py_value": 0.1864809878797267,
+        "abs_diff": 1.0153505993315548e-05,
+        "tol": 0.0001,
+        "pass": true
+      },
+      {
+        "check": "Cox_Any_Init_MfrStrata_HR",
+        "r_value": 1.8071416656341,
+        "py_value": 1.8071416659199433,
+        "abs_diff": 2.85843348990511e-10,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "Cox_Any_Init_MfrStrata_SE",
+        "r_value": 0.169637053808815,
+        "py_value": 0.1696370551063387,
+        "abs_diff": 1.2975236995949047e-09,
+        "tol": 0.0001,
+        "pass": true
+      },
+      {
+        "check": "Cox_Official_SW_MfrModStrata_HR",
+        "r_value": 2.26316174989189,
+        "py_value": 2.263161808277225,
+        "abs_diff": 5.838533478907948e-08,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "Cox_Official_SW_MfrModStrata_SE",
+        "r_value": 0.253073786701829,
+        "py_value": 0.25307378245507633,
+        "abs_diff": 4.246752671743792e-09,
+        "tol": 0.0001,
+        "pass": true
+      },
+      {
+        "check": "FG_crr_vs_finegray_OffSW_Init",
+        "r_value": 2.63942353519503,
+        "py_value": 2.63934545400456,
+        "abs_diff": 7.808119046970319e-05,
+        "tol": 0.0005,
+        "pass": true
+      },
+      {
+        "check": "FG_crr_vs_finegray_OffSW_Vis",
+        "r_value": 2.74585837494142,
+        "py_value": 2.74581760082061,
+        "abs_diff": 4.077412080993881e-05,
+        "tol": 0.0005,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_Pure_Brachy_aOR",
+        "r_value": 2.49668221203135,
+        "py_value": 2.4966822121298695,
+        "abs_diff": 9.851941484839699e-11,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_Pure_Brachy_aOR_SE",
+        "r_value": 0.0983172750045603,
+        "py_value": 0.09831741839335337,
+        "abs_diff": 1.4338879306130536e-07,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_Pure_Particle_aOR",
+        "r_value": 1.87183798958252,
+        "py_value": 1.8718379896555304,
+        "abs_diff": 7.301048654539954e-11,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_Pure_Particle_aOR_SE",
+        "r_value": 0.146866780164044,
+        "py_value": 0.14686692869081355,
+        "abs_diff": 1.4852676955001698e-07,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_Pure_TPS_aOR",
+        "r_value": 1.02599452695689,
+        "py_value": 1.025994526977647,
+        "abs_diff": 2.0756951712996852e-11,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_Pure_TPS_aOR_SE",
+        "r_value": 0.113803851020432,
+        "py_value": 0.11380418149832643,
+        "abs_diff": 3.3047789442519626e-07,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_Pure_MfrSrc_aOR",
+        "r_value": 0.308749579696004,
+        "py_value": 0.3087495796873835,
+        "abs_diff": 8.620493208155722e-12,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_Pure_MfrSrc_aOR_SE",
+        "r_value": 0.0949246346268838,
+        "py_value": 0.09492472776788749,
+        "abs_diff": 9.314100368751355e-08,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_Official_Brachy_aOR",
+        "r_value": 3.68975079548248,
+        "py_value": 3.689750795688956,
+        "abs_diff": 2.0647616949531766e-10,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_Official_Brachy_aOR_SE",
+        "r_value": 0.0904489416792995,
+        "py_value": 0.09044910830315027,
+        "abs_diff": 1.6662385077248487e-07,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_JAQ_vs_IYE_All_aOR",
+        "r_value": 3.17639519240733,
+        "py_value": 3.1763951933577372,
+        "abs_diff": 9.50407308408785e-10,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_JAQ_vs_IYE_All_aOR_SE",
+        "r_value": 0.137517535767837,
+        "py_value": 0.13751800113303433,
+        "abs_diff": 4.653651973218764e-07,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_JAQ_vs_IYE_Mod_aOR",
+        "r_value": 3.03652701655352,
+        "py_value": 3.0365270165551563,
+        "abs_diff": 1.6364687382974807e-12,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "MAUDE_JAQ_vs_IYE_Mod_aOR_SE",
+        "r_value": 0.310426915304333,
+        "py_value": 0.3104269425794476,
+        "abs_diff": 2.727511461131371e-08,
+        "tol": 1e-05,
+        "pass": true
+      },
+      {
+        "check": "XB_UK_FDA_Unified_Median",
+        "r_value": 19.0,
+        "py_value": 19.0,
+        "abs_diff": 0.0,
+        "tol": 1e-09,
+        "pass": true
+      },
+      {
+        "check": "XB_UK_FDA_Unified_WilcoxonP",
+        "r_value": 0.00277661738490842,
+        "py_value": 0.0027766173849084167,
+        "abs_diff": 3.469446951953614e-18,
+        "tol": 1e-06,
+        "pass": true
+      },
+      {
+        "check": "XB_HC_FDA_Unified_Median",
+        "r_value": 9.0,
+        "py_value": 9.0,
+        "abs_diff": 0.0,
+        "tol": 1e-09,
+        "pass": true
+      }
+    ]
+  },
+  "assertions": {
+    "jan1_proxy_used_count": 0,
+    "exact_chrono_violations": 0,
+    "shared_event_violations": 0,
+    "tvc_interval_violations": 0,
+    "baseline_chrono_assertions_checked": 813,
+    "all_assertions_passed": true
+  },
+  "backfill_139_audit": {
+    "raw_edges_total": 1524,
+    "verified_edges": 1521,
+    "future_edges_removed": 2,
+    "ocr_self_citation_removed": 1,
+    "ocr_self_citation_detail": "K061582 -> K051582 (FDA cover letter Jul 25 2006 OCR misread of self K061582)",
+    "prior_proxy_edges_total": 139,
+    "prior_proxy_children_total": 115,
+    "prior_proxy_unique_predicates_total": 95,
+    "backfilled_exact_edges": 136,
+    "backfilled_exact_children": 112,
+    "backfilled_exact_unique_predicates": 92,
+    "unindexed_unknown_edges": 2,
+    "unindexed_unknown_details": [
+      {
+        "child_k_number": "K082775",
+        "child_decision_date": "2009-02-19",
+        "predicate_k_number": "K072585",
+        "notes": "Vendor summary typo alongside verified K072485; 0 recalls"
+      },
+      {
+        "child_k_number": "K132908",
+        "child_decision_date": "2014-03-04",
+        "predicate_k_number": "K982019",
+        "notes": "Unindexed historical head immobilization K-number; 0 recalls"
+      }
+    ],
+    "exact_date_edges_total": 1519,
+    "exact_date_children": 874,
+    "exact_chrono_valid_n": 1519
+  },
+  "audit_100": {
+    "clearances": 100,
+    "edges": 166,
+    "exact_dates_n": 166,
+    "exact_chrono_valid_n": 166,
+    "pdf_rows": 166,
+    "id_in_pdf_n": 162,
+    "near_cue_n": 160,
+    "neg_fp": 0,
+    "neg_n": 100
+  },
+  "cohort_counts": {
+    "ge2003_total": 1077,
+    "ge2003_exact_known_pred_n": 874,
+    "ge2003_events_any": 227,
+    "ge2003_events_sw_off": 108,
+    "ge2003_events_hw_off": 103,
+    "ge2003_events_ui_off": 16,
+    "ge2003_events_sw_aug": 119,
+    "ge2003_events_hw_aug": 108,
+    "ge2003_median_followup_yr": 12.6461327857632,
+    "ge2003_iqr_followup_yr": [
+      6.64476386036961,
+      18.4202600958248
+    ],
+    "ge2003_total_device_years": 13421.3661875427,
+    "modern_2015_2026_total": 502,
+    "modern_2015_2026_exact_known_pred_n": 461,
+    "modern_2015_2026_events_any": 75,
+    "modern_2015_2026_events_sw_off": 38,
+    "modern_2015_2026_events_sw_aug": 46,
+    "modern_2015_2026_known_no_brachy_n": 396,
+    "modern_2015_2026_known_no_brachy_sw_off": 38,
+    "modern_2015_2026_known_no_brachy_sw_aug": 46,
+    "ag_total_recurrent_events": 711,
+    "ag_total_sw_off_recurrent": 370,
+    "ag_total_sw_aug_recurrent": 444,
+    "ag_distinct_fda_events": 556,
+    "clock1_init_n": 239,
+    "clock2a_vis_n": 216,
+    "clock2a_shifted_n": 23,
+    "clock2b_strict_posted_before_t0_n": 185,
+    "clock2b_strict_posted_ge_t0_n": 21,
+    "clock2b_strict_unverified_field_n": 33,
+    "n_lineages": 611
+  },
+  "lineage_stats": {
+    "n_lineages": 611,
+    "max_sw_in_lineage": 19,
+    "global_comp_max_id": "K000922",
+    "global_comp_max_n": 620,
+    "global_comp_max_sw": 93,
+    "n_resolved_vendors": 49,
+    "n_resolved_vendor_clearances": 692
+  },
+  "pdf_era_exact": {
+    "n_2003_2014": 510,
+    "n_2015_2026": 482,
+    "features": {
+      "mentions_software": {
+        "x_2003_2014": 305,
+        "pct_2003_2014_raw": 59.80392156862745,
+        "pct_2003_2014_1dp": "59.8",
+        "x_2015_2026": 391,
+        "pct_2015_2026_raw": 81.12033195020747,
+        "pct_2015_2026_1dp": "81.1",
+        "ratio_raw": 1.3564383375280593,
+        "ratio_str": "1.4×"
+      },
+      "mentions_cybersecurity": {
+        "x_2003_2014": 15,
+        "pct_2003_2014_raw": 2.9411764705882355,
+        "pct_2003_2014_1dp": "2.9",
+        "x_2015_2026": 176,
+        "pct_2015_2026_raw": 36.51452282157676,
+        "pct_2015_2026_1dp": "36.5",
+        "ratio_raw": 12.4149377593361,
+        "ratio_str": "12.4×"
+      },
+      "mentions_adaptive_igrt": {
+        "x_2003_2014": 25,
+        "pct_2003_2014_raw": 4.901960784313726,
+        "pct_2003_2014_1dp": "4.9",
+        "x_2015_2026": 133,
+        "pct_2015_2026_raw": 27.593360995850624,
+        "pct_2015_2026_1dp": "27.6",
+        "ratio_raw": 5.629045643153527,
+        "ratio_str": "5.6×"
+      },
+      "mentions_ai_ml": {
+        "x_2003_2014": 1,
+        "pct_2003_2014_raw": 0.19607843137254902,
+        "pct_2003_2014_1dp": "0.2",
+        "x_2015_2026": 86,
+        "pct_2015_2026_raw": 17.842323651452283,
+        "pct_2015_2026_1dp": "17.8",
+        "ratio_raw": 90.99585062240664,
+        "ratio_str": "91×"
+      }
+    }
+  },
+  "ph_diagnostics_formatted": {
+    "any_global_p": "0.0023",
+    "any_pred_init_p": "0.0062",
+    "sw_global_p": "0.46",
+    "sw_pred_init_p": "0.27"
+  },
+  "formatted_cif": {
+    "off_sw_init_prior_3y": {
+      "raw_pct": 15.1388402654989,
+      "raw_lo": 10.4984841518192,
+      "raw_hi": 19.7791963791787,
+      "pct_1dp": "15.1",
+      "ci_1dp": "10.5%–19.8%",
+      "pct_ci": "15.1% (10.5%–19.8%)"
+    },
+    "off_sw_init_prior_5y": {
+      "raw_pct": 19.0213055489145,
+      "raw_lo": 13.8679942209883,
+      "raw_hi": 24.1746168768407,
+      "pct_1dp": "19.0",
+      "ci_1dp": "13.9%–24.2%",
+      "pct_ci": "19.0% (13.9%–24.2%)"
+    },
+    "off_sw_init_prior_10y": {
+      "raw_pct": 20.7258245928978,
+      "raw_lo": 15.3292627295966,
+      "raw_hi": 26.1223864561989,
+      "pct_1dp": "20.7",
+      "ci_1dp": "15.3%–26.1%",
+      "pct_ci": "20.7% (15.3%–26.1%)"
+    },
+    "off_sw_init_clean_3y": {
+      "raw_pct": 4.52708953260919,
+      "raw_lo": 2.85450060970173,
+      "raw_hi": 6.19967845551665,
+      "pct_1dp": "4.5",
+      "ci_1dp": "2.9%–6.2%",
+      "pct_ci": "4.5% (2.9%–6.2%)"
+    },
+    "off_sw_init_clean_5y": {
+      "raw_pct": 6.94449224263966,
+      "raw_lo": 4.82592293158297,
+      "raw_hi": 9.06306155369635,
+      "pct_1dp": "6.9",
+      "ci_1dp": "4.8%–9.1%",
+      "pct_ci": "6.9% (4.8%–9.1%)"
+    },
+    "off_sw_init_clean_10y": {
+      "raw_pct": 8.83054474999739,
+      "raw_lo": 6.38257088181492,
+      "raw_hi": 11.2785186181799,
+      "pct_1dp": "8.8",
+      "ci_1dp": "6.4%–11.3%",
+      "pct_ci": "8.8% (6.4%–11.3%)"
+    },
+    "off_sw_init_gray_p": "<0.0001",
+    "off_hw_init_prior_10y": {
+      "raw_pct": 13.9045558071127,
+      "raw_lo": 9.31151792733893,
+      "raw_hi": 18.4975936868864,
+      "pct_1dp": "13.9",
+      "ci_1dp": "9.3%–18.5%",
+      "pct_ci": "13.9% (9.3%–18.5%)"
+    },
+    "off_hw_init_clean_10y": {
+      "raw_pct": 8.0292611434552,
+      "raw_lo": 5.66051140762557,
+      "raw_hi": 10.3980108792848,
+      "pct_1dp": "8.0",
+      "ci_1dp": "5.7%–10.4%",
+      "pct_ci": "8.0% (5.7%–10.4%)"
+    },
+    "off_hw_init_gray_p": "0.0018",
+    "off_ui_init_prior_10y": {
+      "raw_pct": 4.49749768219687,
+      "raw_lo": 1.74339787589681,
+      "raw_hi": 7.25159748849694,
+      "pct_1dp": "4.5",
+      "ci_1dp": "1.7%–7.3%",
+      "pct_ci": "4.5% (1.7%–7.3%)"
+    },
+    "off_ui_init_clean_10y": {
+      "raw_pct": 1.09005659191126,
+      "raw_lo": 0.200750869161898,
+      "raw_hi": 1.97936231466063,
+      "pct_1dp": "1.1",
+      "ci_1dp": "0.2%–2.0%",
+      "pct_ci": "1.1% (0.2%–2.0%)"
+    },
+    "off_sw_vis_prior_10y": {
+      "raw_pct": 20.4771132910682,
+      "raw_lo": 14.8098465880057,
+      "raw_hi": 26.1443799941306,
+      "pct_1dp": "20.5",
+      "ci_1dp": "14.8%–26.1%",
+      "pct_ci": "20.5% (14.8%–26.1%)"
+    },
+    "off_sw_vis_clean_10y": {
+      "raw_pct": 9.37918575900439,
+      "raw_lo": 6.91806631551501,
+      "raw_hi": 11.8403052024938,
+      "pct_1dp": "9.4",
+      "ci_1dp": "6.9%–11.8%",
+      "pct_ci": "9.4% (6.9%–11.8%)"
+    },
+    "off_sw_vis_shifted_10y": {
+      "raw_pct": 21.7391304347826,
+      "raw_lo": 4.37144674313173,
+      "raw_hi": 39.1068141264335,
+      "pct_1dp": "21.7",
+      "ci_1dp": "4.4%–39.1%",
+      "pct_ci": "21.7% (4.4%–39.1%)"
+    },
+    "off_sw_vis_gray_p": "<0.0001",
+    "any_init_prior_3y": {
+      "raw_pct": 30.7283957473065,
+      "raw_lo": 24.7417665288716,
+      "raw_hi": 36.7150249657414,
+      "pct_1dp": "30.7",
+      "ci_1dp": "24.7%–36.7%",
+      "pct_ci": "30.7% (24.7%–36.7%)"
+    },
+    "any_init_prior_5y": {
+      "raw_pct": 35.1063205859078,
+      "raw_lo": 28.8468318893602,
+      "raw_hi": 41.3658092824553,
+      "pct_1dp": "35.1",
+      "ci_1dp": "28.8%–41.4%",
+      "pct_ci": "35.1% (28.8%–41.4%)"
+    },
+    "any_init_prior_10y": {
+      "raw_pct": 39.1278780822073,
+      "raw_lo": 32.5770634647002,
+      "raw_hi": 45.6786926997145,
+      "pct_1dp": "39.1",
+      "ci_1dp": "32.6%–45.7%",
+      "pct_ci": "39.1% (32.6%–45.7%)"
+    },
+    "any_init_clean_3y": {
+      "raw_pct": 9.626498299358,
+      "raw_lo": 7.24218240785249,
+      "raw_hi": 12.0108141908635,
+      "pct_1dp": "9.6",
+      "ci_1dp": "7.2%–12.0%",
+      "pct_ci": "9.6% (7.2%–12.0%)"
+    },
+    "any_init_clean_5y": {
+      "raw_pct": 13.4200286516477,
+      "raw_lo": 10.5883947119931,
+      "raw_hi": 16.2516625913022,
+      "pct_1dp": "13.4",
+      "ci_1dp": "10.6%–16.3%",
+      "pct_ci": "13.4% (10.6%–16.3%)"
+    },
+    "any_init_clean_10y": {
+      "raw_pct": 17.9498624853639,
+      "raw_lo": 14.6063996263247,
+      "raw_hi": 21.293325344403,
+      "pct_1dp": "17.9",
+      "ci_1dp": "14.6%–21.3%",
+      "pct_ci": "17.9% (14.6%–21.3%)"
+    },
+    "any_init_gray_p": "<0.0001",
+    "aug_sw_init_prior_10y": {
+      "raw_pct": 24.3145064794683,
+      "raw_lo": 18.5914780199314,
+      "raw_hi": 30.0375349390052,
+      "pct_1dp": "24.3",
+      "ci_1dp": "18.6%–30.0%",
+      "pct_ci": "24.3% (18.6%–30.0%)"
+    },
+    "aug_sw_init_clean_10y": {
+      "raw_pct": 9.41257670355811,
+      "raw_lo": 6.88564271112255,
+      "raw_hi": 11.9395106959937,
+      "pct_1dp": "9.4",
+      "ci_1dp": "6.9%–11.9%",
+      "pct_ci": "9.4% (6.9%–11.9%)"
+    },
+    "mod_off_sw_tps_10y": {
+      "raw_pct": 16.3899505590013,
+      "raw_lo": 11.4555924022773,
+      "raw_hi": 21.3243087157252,
+      "pct_1dp": "16.4",
+      "ci_1dp": "11.5%–21.3%",
+      "pct_ci": "16.4% (11.5%–21.3%)"
+    },
+    "mod_off_sw_part_10y": {
+      "raw_pct": 14.2822036043576,
+      "raw_lo": 7.01233802533938,
+      "raw_hi": 21.5520691833759,
+      "pct_1dp": "14.3",
+      "ci_1dp": "7.0%–21.6%",
+      "pct_ci": "14.3% (7.0%–21.6%)"
+    },
+    "mod_off_sw_linac_10y": {
+      "raw_pct": 12.0218749169923,
+      "raw_lo": 8.92968744602437,
+      "raw_hi": 15.1140623879603,
+      "pct_1dp": "12.0",
+      "ci_1dp": "8.9%–15.1%",
+      "pct_ci": "12.0% (8.9%–15.1%)"
+    },
+    "mod_off_sw_brachy_10y": {
+      "raw_pct": 0.941520991482331,
+      "raw_lo": 0,
+      "raw_hi": 2.24338776613022,
+      "pct_1dp": "0.9",
+      "ci_1dp": "0.0%–2.2%",
+      "pct_ci": "0.9% (0.0%–2.2%)"
+    },
+    "mod_off_sw_gray_p": "<0.0001",
+    "mod_off_hw_linac_10y": {
+      "raw_pct": 13.2379032977239,
+      "raw_lo": 9.96856750506559,
+      "raw_hi": 16.5072390903822,
+      "pct_1dp": "13.2",
+      "ci_1dp": "10.0%–16.5%",
+      "pct_ci": "13.2% (10.0%–16.5%)"
+    },
+    "mod_off_hw_part_10y": {
+      "raw_pct": 14.2667070705171,
+      "raw_lo": 6.95120418226599,
+      "raw_hi": 21.5822099587682,
+      "pct_1dp": "14.3",
+      "ci_1dp": "7.0%–21.6%",
+      "pct_ci": "14.3% (7.0%–21.6%)"
+    },
+    "mod_off_hw_tps_10y": {
+      "raw_pct": 6.69291755710922,
+      "raw_lo": 3.46186792110379,
+      "raw_hi": 9.92396719311465,
+      "pct_1dp": "6.7",
+      "ci_1dp": "3.5%–9.9%",
+      "pct_ci": "6.7% (3.5%–9.9%)"
+    },
+    "mod_off_hw_brachy_10y": {
+      "raw_pct": 5.40063797830282,
+      "raw_lo": 2.28084184692089,
+      "raw_hi": 8.52043410968475,
+      "pct_1dp": "5.4",
+      "ci_1dp": "2.3%–8.5%",
+      "pct_ci": "5.4% (2.3%–8.5%)"
+    },
+    "mod_off_hw_gray_p": "0.0056",
+    "modern_any_prior_3y": {
+      "raw_pct": 24.1307425910464,
+      "raw_lo": 16.6580582431165,
+      "raw_hi": 31.6034269389763,
+      "pct_1dp": "24.1",
+      "ci_1dp": "16.7%–31.6%",
+      "pct_ci": "24.1% (16.7%–31.6%)"
+    },
+    "modern_any_clean_3y": {
+      "raw_pct": 6.68146188554087,
+      "raw_lo": 3.83331989529972,
+      "raw_hi": 9.52960387578201,
+      "pct_1dp": "6.7",
+      "ci_1dp": "3.8%–9.5%",
+      "pct_ci": "6.7% (3.8%–9.5%)"
+    },
+    "modern_off_sw_prior_5y": {
+      "raw_pct": 13.6730689570628,
+      "raw_lo": 7.55537853246945,
+      "raw_hi": 19.7907593816561,
+      "pct_1dp": "13.7",
+      "ci_1dp": "7.6%–19.8%",
+      "pct_ci": "13.7% (7.6%–19.8%)"
+    },
+    "modern_off_sw_clean_5y": {
+      "raw_pct": 6.61455848245817,
+      "raw_lo": 3.36328194006744,
+      "raw_hi": 9.8658350248489,
+      "pct_1dp": "6.6",
+      "ci_1dp": "3.4%–9.9%",
+      "pct_ci": "6.6% (3.4%–9.9%)"
+    }
+  },
+  "formatted_models": {
+    "fg_off_sw_init_crr": {
+      "raw_est": 2.63942353519503,
+      "raw_lo": 1.72916477254267,
+      "raw_hi": 4.02885642176102,
+      "raw_p": 6.85992511300863e-06,
+      "est_2dp": "2.64",
+      "ci_2dp": "1.73–4.03",
+      "est_ci": "2.64 (1.73–4.03)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.30",
+      "e_common_ci": "2.28"
+    },
+    "fg_off_sw_init_lin": {
+      "raw_est": 2.63934545400456,
+      "raw_lo": 1.37439379762606,
+      "raw_hi": 5.0685214365831,
+      "raw_p": 0.0035548741827639,
+      "est_2dp": "2.64",
+      "ci_2dp": "1.37–5.07",
+      "est_ci": "2.64 (1.37–5.07)",
+      "p_str": "0.0036",
+      "e_common_pt": "3.30",
+      "e_common_ci": "1.80"
+    },
+    "fg_off_sw_init_tps": {
+      "raw_est": 18.5129996154167,
+      "raw_lo": 4.4416799307468,
+      "raw_hi": 77.1625061022341,
+      "raw_p": 6.14122612747746e-05,
+      "est_2dp": "18.51",
+      "ci_2dp": "4.44–77.16",
+      "est_ci": "18.51 (4.44–77.16)",
+      "p_str": "<0.0001",
+      "e_common_pt": "12.24",
+      "e_common_ci": "4.92"
+    },
+    "fg_off_sw_init_part": {
+      "raw_est": 14.4217039667826,
+      "raw_lo": 3.26267322261232,
+      "raw_hi": 63.7469740653297,
+      "raw_p": 0.000432270492390764,
+      "est_2dp": "14.42",
+      "ci_2dp": "3.26–63.75",
+      "est_ci": "14.42 (3.26–63.75)",
+      "p_str": "<0.001",
+      "e_common_pt": "10.60",
+      "e_common_ci": "3.91"
+    },
+    "fg_off_sw_init_linac": {
+      "raw_est": 12.9471196934103,
+      "raw_lo": 3.16091949095523,
+      "raw_hi": 53.0313754700644,
+      "raw_p": 0.000371180641234408,
+      "est_2dp": "12.95",
+      "ci_2dp": "3.16–53.03",
+      "est_ci": "12.95 (3.16–53.03)",
+      "p_str": "<0.001",
+      "e_common_pt": "9.95",
+      "e_common_ci": "3.81"
+    },
+    "fg_off_hw_init_crr": {
+      "raw_est": 2.12018463990766,
+      "raw_lo": 1.32777466873726,
+      "raw_hi": 3.38550133026364,
+      "raw_p": 0.00164769482026306,
+      "est_2dp": "2.12",
+      "ci_2dp": "1.33–3.39",
+      "est_ci": "2.12 (1.33–3.39)",
+      "p_str": "0.0016",
+      "e_common_pt": "2.74",
+      "e_common_ci": "1.73"
+    },
+    "fg_off_sw_vis3_vis": {
+      "raw_est": 2.74585837494142,
+      "raw_lo": 1.77330407059119,
+      "raw_hi": 4.25180223757244,
+      "raw_p": 5.95966283107033e-06,
+      "est_2dp": "2.75",
+      "ci_2dp": "1.77–4.25",
+      "est_ci": "2.75 (1.77–4.25)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.41",
+      "e_common_ci": "2.33"
+    },
+    "fg_off_sw_vis3_notvis": {
+      "raw_est": 2.01272102398871,
+      "raw_lo": 0.804504762442256,
+      "raw_hi": 5.03545300105906,
+      "raw_p": 0.134898288062989,
+      "est_2dp": "2.01",
+      "ci_2dp": "0.80–5.04",
+      "est_ci": "2.01 (0.80–5.04)",
+      "p_str": "0.13",
+      "e_common_pt": "2.62",
+      "e_common_ci": "1.00"
+    },
+    "fg_off_sw_vis_lin": {
+      "raw_est": 2.74581760082061,
+      "raw_lo": 1.3963821978563,
+      "raw_hi": 5.3993199774036,
+      "raw_p": 0.0034143930512117,
+      "est_2dp": "2.75",
+      "ci_2dp": "1.40–5.40",
+      "est_ci": "2.75 (1.40–5.40)",
+      "p_str": "0.0034",
+      "e_common_pt": "3.41",
+      "e_common_ci": "1.83"
+    },
+    "fg_off_sw_vis_bin": {
+      "raw_est": 2.60997037092179,
+      "raw_lo": 1.70300307392473,
+      "raw_hi": 3.99996068203848,
+      "raw_p": 1.06232211331791e-05,
+      "est_2dp": "2.61",
+      "ci_2dp": "1.70–4.00",
+      "est_ci": "2.61 (1.70–4.00)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.27",
+      "e_common_ci": "2.25"
+    },
+    "fg_off_sw_sp_before": {
+      "raw_est": 2.65599148418037,
+      "raw_lo": 1.69462193072271,
+      "raw_hi": 4.16275196027363,
+      "raw_p": 2.03823814082243e-05,
+      "est_2dp": "2.66",
+      "ci_2dp": "1.69–4.16",
+      "est_ci": "2.66 (1.69–4.16)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.32",
+      "e_common_ci": "2.24"
+    },
+    "fg_off_sw_sp_ge_t0": {
+      "raw_est": 2.0623622199312,
+      "raw_lo": 0.827641466774532,
+      "raw_hi": 5.13910684390375,
+      "raw_p": 0.120209075988002,
+      "est_2dp": "2.06",
+      "ci_2dp": "0.83–5.14",
+      "est_ci": "2.06 (0.83–5.14)",
+      "p_str": "0.12",
+      "e_common_pt": "2.68",
+      "e_common_ci": "1.00"
+    },
+    "fg_off_sw_sp_unver": {
+      "raw_est": 3.38377342116223,
+      "raw_lo": 1.31895484506281,
+      "raw_hi": 8.68105728457951,
+      "raw_p": 0.0112151807035341,
+      "est_2dp": "3.38",
+      "ci_2dp": "1.32–8.68",
+      "est_ci": "3.38 (1.32–8.68)",
+      "p_str": "0.011",
+      "e_common_pt": "4.02",
+      "e_common_ci": "1.72"
+    },
+    "fg_aug_sw_init_crr": {
+      "raw_est": 2.99028873865109,
+      "raw_lo": 2.00317447817407,
+      "raw_hi": 4.46382820764276,
+      "raw_p": 8.37850095252814e-08,
+      "est_2dp": "2.99",
+      "ci_2dp": "2.00–4.46",
+      "est_ci": "2.99 (2.00–4.46)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.65",
+      "e_common_ci": "2.61"
+    },
+    "fg_aug_hw_init_crr": {
+      "raw_est": 2.09385086604691,
+      "raw_lo": 1.33104889589348,
+      "raw_hi": 3.29380195030508,
+      "raw_p": 0.00138771094302331,
+      "est_2dp": "2.09",
+      "ci_2dp": "1.33–3.29",
+      "est_ci": "2.09 (1.33–3.29)",
+      "p_str": "0.0014",
+      "e_common_pt": "2.71",
+      "e_common_ci": "1.74"
+    },
+    "fg_kn_off_sw_init": {
+      "raw_est": 2.66293115927226,
+      "raw_lo": 1.74206861890101,
+      "raw_hi": 4.07056431766538,
+      "raw_p": 6.07497191376136e-06,
+      "est_2dp": "2.66",
+      "ci_2dp": "1.74–4.07",
+      "est_ci": "2.66 (1.74–4.07)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.33",
+      "e_common_ci": "2.30"
+    },
+    "fg_boundA_excl2": {
+      "raw_est": 2.64983512896163,
+      "raw_lo": 1.73718164095953,
+      "raw_hi": 4.0419643203233,
+      "raw_p": 6.07965202548572e-06,
+      "est_2dp": "2.65",
+      "ci_2dp": "1.74–4.04",
+      "est_ci": "2.65 (1.74–4.04)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.31",
+      "e_common_ci": "2.29"
+    },
+    "fg_boundB_clean": {
+      "raw_est": 2.64980758237796,
+      "raw_lo": 1.73525090031454,
+      "raw_hi": 4.04637751368114,
+      "raw_p": 6.4285755970679e-06,
+      "est_2dp": "2.65",
+      "ci_2dp": "1.74–4.05",
+      "est_ci": "2.65 (1.74–4.05)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.31",
+      "e_common_ci": "2.29"
+    },
+    "fg_boundC_exposed": {
+      "raw_est": 2.61843776700375,
+      "raw_lo": 1.71658092172682,
+      "raw_hi": 3.99411193081097,
+      "raw_p": 7.88939000948491e-06,
+      "est_2dp": "2.62",
+      "ci_2dp": "1.72–3.99",
+      "est_ci": "2.62 (1.72–3.99)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.28",
+      "e_common_ci": "2.26"
+    },
+    "fg_dose_1": {
+      "raw_est": 2.53018896878665,
+      "raw_lo": 1.61964987302584,
+      "raw_hi": 3.95261736773372,
+      "raw_p": 4.52823644046421e-05,
+      "est_2dp": "2.53",
+      "ci_2dp": "1.62–3.95",
+      "est_ci": "2.53 (1.62–3.95)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.19",
+      "e_common_ci": "2.14"
+    },
+    "fg_dose_2p": {
+      "raw_est": 3.59415065473628,
+      "raw_lo": 1.72095125326781,
+      "raw_hi": 7.50626660947673,
+      "raw_p": 0.000661978817513862,
+      "est_2dp": "3.59",
+      "ci_2dp": "1.72–7.51",
+      "est_ci": "3.59 (1.72–7.51)",
+      "p_str": "<0.001",
+      "e_common_pt": "4.21",
+      "e_common_ci": "2.27"
+    },
+    "fg_modern_off_sw_nb_init": {
+      "raw_est": 2.83845371828692,
+      "raw_lo": 1.41923537667351,
+      "raw_hi": 5.67687336665807,
+      "raw_p": 0.00317741254396729,
+      "est_2dp": "2.84",
+      "ci_2dp": "1.42–5.68",
+      "est_ci": "2.84 (1.42–5.68)",
+      "p_str": "0.0032",
+      "e_common_pt": "3.50",
+      "e_common_ci": "1.87"
+    },
+    "fg_modern_off_sw_nb_vis": {
+      "raw_est": 2.91214606471046,
+      "raw_lo": 1.42099995474939,
+      "raw_hi": 5.96804713037746,
+      "raw_p": 0.00350283634393994,
+      "est_2dp": "2.91",
+      "ci_2dp": "1.42–5.97",
+      "est_ci": "2.91 (1.42–5.97)",
+      "p_str": "0.0035",
+      "e_common_pt": "3.57",
+      "e_common_ci": "1.87"
+    },
+    "fg_modern_aug_sw_nb_init": {
+      "raw_est": 3.87355776337401,
+      "raw_lo": 2.09162046758609,
+      "raw_hi": 7.17360055455544,
+      "raw_p": 1.65412311261338e-05,
+      "est_2dp": "3.87",
+      "ci_2dp": "2.09–7.17",
+      "est_ci": "3.87 (2.09–7.17)",
+      "p_str": "<0.0001",
+      "e_common_pt": "4.45",
+      "e_common_ci": "2.71"
+    },
+    "fg_modern_off_hw_full": {
+      "raw_est": 2.41381902418597,
+      "raw_lo": 1.02582098004294,
+      "raw_hi": 5.67986266110313,
+      "raw_p": 0.0435504829185261,
+      "est_2dp": "2.41",
+      "ci_2dp": "1.03–5.68",
+      "est_ci": "2.41 (1.03–5.68)",
+      "p_str": "0.044",
+      "e_common_pt": "3.07",
+      "e_common_ci": "1.15"
+    },
+    "cox_off_sw_init_lin": {
+      "raw_est": 2.97434939140508,
+      "raw_lo": 1.58589330570265,
+      "raw_hi": 5.57840446790466,
+      "raw_p": 0.000680840095410345,
+      "est_2dp": "2.97",
+      "ci_2dp": "1.59–5.58",
+      "est_ci": "2.97 (1.59–5.58)",
+      "p_str": "<0.001",
+      "e_common_pt": "3.63",
+      "e_common_ci": "2.09"
+    },
+    "cox_off_hw_init_lin": {
+      "raw_est": 2.44325504902258,
+      "raw_lo": 1.63260971041532,
+      "raw_hi": 3.65641291760771,
+      "raw_p": 1.4053360994519e-05,
+      "est_2dp": "2.44",
+      "ci_2dp": "1.63–3.66",
+      "est_ci": "2.44 (1.63–3.66)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.10",
+      "e_common_ci": "2.16"
+    },
+    "cox_off_sw_vis3_vis": {
+      "raw_est": 3.12835367051178,
+      "raw_lo": 1.60495157959388,
+      "raw_hi": 6.09775198967744,
+      "raw_p": 0.00081022566129602,
+      "est_2dp": "3.13",
+      "ci_2dp": "1.60–6.10",
+      "est_ci": "3.13 (1.60–6.10)",
+      "p_str": "<0.001",
+      "e_common_pt": "3.78",
+      "e_common_ci": "2.12"
+    },
+    "cox_off_sw_vis3_notvis": {
+      "raw_est": 2.14500630150867,
+      "raw_lo": 0.764693028529715,
+      "raw_hi": 6.01686148801226,
+      "raw_p": 0.147013094700281,
+      "est_2dp": "2.15",
+      "ci_2dp": "0.76–6.02",
+      "est_ci": "2.15 (0.76–6.02)",
+      "p_str": "0.15",
+      "e_common_pt": "2.77",
+      "e_common_ci": "1.00"
+    },
+    "cox_off_sw_sp_before": {
+      "raw_est": 3.0069264715679,
+      "raw_lo": 1.5943058714088,
+      "raw_hi": 5.67118704607555,
+      "raw_p": 0.000671808588933734,
+      "est_2dp": "3.01",
+      "ci_2dp": "1.59–5.67",
+      "est_ci": "3.01 (1.59–5.67)",
+      "p_str": "<0.001",
+      "e_common_pt": "3.67",
+      "e_common_ci": "2.11"
+    },
+    "cox_aug_sw_init_lin": {
+      "raw_est": 3.26285260676176,
+      "raw_lo": 1.71692066171733,
+      "raw_hi": 6.20075660502753,
+      "raw_p": 0.000306222321496706,
+      "est_2dp": "3.26",
+      "ci_2dp": "1.72–6.20",
+      "est_ci": "3.26 (1.72–6.20)",
+      "p_str": "<0.001",
+      "e_common_pt": "3.91",
+      "e_common_ci": "2.26"
+    },
+    "cox_any_init_lin": {
+      "raw_est": 2.865070419242,
+      "raw_lo": 1.98789642833649,
+      "raw_hi": 4.12930391654493,
+      "raw_p": 1.65952992865175e-08,
+      "est_2dp": "2.87",
+      "ci_2dp": "1.99–4.13",
+      "est_ci": "2.87 (1.99–4.13)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.53",
+      "e_common_ci": "2.59"
+    },
+    "cox_any_init_vendor_cl": {
+      "raw_est": 2.865070419242,
+      "raw_lo": 1.89411962047294,
+      "raw_hi": 4.33374345447409,
+      "raw_p": 6.19169770315843e-07,
+      "est_2dp": "2.87",
+      "ci_2dp": "1.89–4.33",
+      "est_ci": "2.87 (1.89–4.33)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.53",
+      "e_common_ci": "2.48"
+    },
+    "cox_off_sw_mod_strata": {
+      "raw_est": 3.01036798157481,
+      "raw_lo": 1.61097534010088,
+      "raw_hi": 5.62535946945238,
+      "raw_p": 0.000550754494775753,
+      "est_2dp": "3.01",
+      "ci_2dp": "1.61–5.63",
+      "est_ci": "3.01 (1.61–5.63)",
+      "p_str": "<0.001",
+      "e_common_pt": "3.67",
+      "e_common_ci": "2.13"
+    },
+    "cox_off_sw_vis_mod_strata": {
+      "raw_est": 3.16726763090655,
+      "raw_lo": 1.62954489243098,
+      "raw_hi": 6.15606498009584,
+      "raw_p": 0.000673675572094672,
+      "est_2dp": "3.17",
+      "ci_2dp": "1.63–6.16",
+      "est_ci": "3.17 (1.63–6.16)",
+      "p_str": "<0.001",
+      "e_common_pt": "3.82",
+      "e_common_ci": "2.15"
+    },
+    "cox_off_sw_mfr_mod_strata": {
+      "raw_est": 2.26316174989189,
+      "raw_lo": 1.37815732147083,
+      "raw_hi": 3.71648506768979,
+      "raw_p": 0.00124933635689483,
+      "est_2dp": "2.26",
+      "ci_2dp": "1.38–3.72",
+      "est_ci": "2.26 (1.38–3.72)",
+      "p_str": "0.0012",
+      "e_common_pt": "2.90",
+      "e_common_ci": "1.81"
+    },
+    "cox_off_sw_vis_mfr_mod": {
+      "raw_est": 2.19850776118287,
+      "raw_lo": 1.31546726097315,
+      "raw_hi": 3.67431141722651,
+      "raw_p": 0.00264410970999321,
+      "est_2dp": "2.20",
+      "ci_2dp": "1.32–3.67",
+      "est_ci": "2.20 (1.32–3.67)",
+      "p_str": "0.0026",
+      "e_common_pt": "2.83",
+      "e_common_ci": "1.71"
+    },
+    "cox_aug_sw_mfr_mod_strata": {
+      "raw_est": 2.14995716689028,
+      "raw_lo": 1.33912794003382,
+      "raw_hi": 3.45173577615454,
+      "raw_p": 0.00153016789290344,
+      "est_2dp": "2.15",
+      "ci_2dp": "1.34–3.45",
+      "est_ci": "2.15 (1.34–3.45)",
+      "p_str": "0.0015",
+      "e_common_pt": "2.78",
+      "e_common_ci": "1.75"
+    },
+    "cox_any_mfr_strata": {
+      "raw_est": 1.8071416656341,
+      "raw_lo": 1.2959757558851,
+      "raw_hi": 2.51992445448209,
+      "raw_p": 0.00048608655753286,
+      "est_2dp": "1.81",
+      "ci_2dp": "1.30–2.52",
+      "est_ci": "1.81 (1.30–2.52)",
+      "p_str": "<0.001",
+      "e_common_pt": "2.38",
+      "e_common_ci": "1.68"
+    },
+    "cox_any_mfr_nsyr": {
+      "raw_est": 1.65125596234385,
+      "raw_lo": 1.17222208248539,
+      "raw_hi": 2.32604921363959,
+      "raw_p": 0.0041187447426058,
+      "est_2dp": "1.65",
+      "ci_2dp": "1.17–2.33",
+      "est_ci": "1.65 (1.17–2.33)",
+      "p_str": "0.0041",
+      "e_common_pt": "2.18",
+      "e_common_ci": "1.48"
+    },
+    "cox_any_mfr_frailty": {
+      "raw_est": 1.82144534473568,
+      "raw_lo": 1.32064555111572,
+      "raw_hi": 2.51215259162947,
+      "raw_p": 0.000256758124159427,
+      "est_2dp": "1.82",
+      "ci_2dp": "1.32–2.51",
+      "est_ci": "1.82 (1.32–2.51)",
+      "p_str": "<0.001",
+      "e_common_pt": "2.39",
+      "e_common_ci": "1.72"
+    },
+    "cox15_any_lin": {
+      "raw_est": 3.41120559956125,
+      "raw_lo": 1.71429903141299,
+      "raw_hi": 6.78780272825967,
+      "raw_p": 0.000473469003136696,
+      "est_2dp": "3.41",
+      "ci_2dp": "1.71–6.79",
+      "est_ci": "3.41 (1.71–6.79)",
+      "p_str": "<0.001",
+      "e_common_pt": "4.04",
+      "e_common_ci": "2.26"
+    },
+    "cox15_any_mfr": {
+      "raw_est": 1.29386181900021,
+      "raw_lo": 0.724540594993498,
+      "raw_hi": 2.31053776452863,
+      "raw_p": 0.383848428996535,
+      "est_2dp": "1.29",
+      "ci_2dp": "0.72–2.31",
+      "est_ci": "1.29 (0.72–2.31)",
+      "p_str": "0.38",
+      "e_common_pt": "1.68",
+      "e_common_ci": "1.00"
+    },
+    "cox15_off_sw_mod": {
+      "raw_est": 3.4135487944432,
+      "raw_lo": 1.28747331245817,
+      "raw_hi": 9.05052963761779,
+      "raw_p": 0.0135918680055024,
+      "est_2dp": "3.41",
+      "ci_2dp": "1.29–9.05",
+      "est_ci": "3.41 (1.29–9.05)",
+      "p_str": "0.014",
+      "e_common_pt": "4.05",
+      "e_common_ci": "1.67"
+    },
+    "cox15_off_sw_vis_mod": {
+      "raw_est": 3.51874571286336,
+      "raw_lo": 1.26317224327495,
+      "raw_hi": 9.80196600876325,
+      "raw_p": 0.0160875997410382,
+      "est_2dp": "3.52",
+      "ci_2dp": "1.26–9.80",
+      "est_ci": "3.52 (1.26–9.80)",
+      "p_str": "0.016",
+      "e_common_pt": "4.14",
+      "e_common_ci": "1.63"
+    },
+    "cox15_aug_sw_mod": {
+      "raw_est": 4.42037926798289,
+      "raw_lo": 1.59772267001315,
+      "raw_hi": 12.2297525343695,
+      "raw_p": 0.0042039647322088,
+      "est_2dp": "4.42",
+      "ci_2dp": "1.60–12.23",
+      "est_ci": "4.42 (1.60–12.23)",
+      "p_str": "0.0042",
+      "e_common_pt": "4.91",
+      "e_common_ci": "2.11"
+    },
+    "firth15_off_sw": {
+      "raw_est": 3.10087453041424,
+      "raw_lo": 1.58503956031258,
+      "raw_hi": 6.06636142979014,
+      "raw_p": 0.00094896657387944,
+      "est_2dp": "3.10",
+      "ci_2dp": "1.59–6.07",
+      "est_ci": "3.10 (1.59–6.07)",
+      "p_str": "<0.001",
+      "e_common_pt": "3.76",
+      "e_common_ci": "2.09"
+    },
+    "firth15_aug_sw": {
+      "raw_est": 3.99982659170839,
+      "raw_lo": 2.18035413301017,
+      "raw_hi": 7.33762122469989,
+      "raw_p": 7.53955081533864e-06,
+      "est_2dp": "4.00",
+      "ci_2dp": "2.18–7.34",
+      "est_ci": "4.00 (2.18–7.34)",
+      "p_str": "<0.0001",
+      "e_common_pt": "4.56",
+      "e_common_ci": "2.81"
+    },
+    "cox15_ai_flag": {
+      "raw_est": 0.712677117177964,
+      "raw_lo": 0.200290077712825,
+      "raw_hi": 2.53586537660309,
+      "raw_p": 0.60093672440994,
+      "est_2dp": "0.71",
+      "ci_2dp": "0.20–2.54",
+      "est_ci": "0.71 (0.20–2.54)",
+      "p_str": "0.60",
+      "e_common_pt": "1.84",
+      "e_common_ci": "1.00"
+    },
+    "cox_dose_off_sw_1": {
+      "raw_est": 2.80298358913239,
+      "raw_lo": 1.48854035315426,
+      "raw_hi": 5.27813504302849,
+      "raw_p": 0.00141349664170878,
+      "est_2dp": "2.80",
+      "ci_2dp": "1.49–5.28",
+      "est_ci": "2.80 (1.49–5.28)",
+      "p_str": "0.0014",
+      "e_common_pt": "3.47",
+      "e_common_ci": "1.96"
+    },
+    "cox_dose_off_sw_2p": {
+      "raw_est": 4.66515004555169,
+      "raw_lo": 1.91449012982464,
+      "raw_hi": 11.3678439018667,
+      "raw_p": 0.000701182503629495,
+      "est_2dp": "4.67",
+      "ci_2dp": "1.91–11.37",
+      "est_ci": "4.67 (1.91–11.37)",
+      "p_str": "<0.001",
+      "e_common_pt": "5.10",
+      "e_common_ci": "2.51"
+    },
+    "cox_dose_any_1": {
+      "raw_est": 2.59698609718779,
+      "raw_lo": 1.84282021539785,
+      "raw_hi": 3.65979097289782,
+      "raw_p": 4.96744673946578e-08,
+      "est_2dp": "2.60",
+      "ci_2dp": "1.84–3.66",
+      "est_ci": "2.60 (1.84–3.66)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.26",
+      "e_common_ci": "2.42"
+    },
+    "cox_dose_any_2p": {
+      "raw_est": 5.16469946475403,
+      "raw_lo": 2.57650895954674,
+      "raw_hi": 10.3528149833886,
+      "raw_p": 3.70250424760294e-06,
+      "est_2dp": "5.16",
+      "ci_2dp": "2.58–10.35",
+      "est_ci": "5.16 (2.58–10.35)",
+      "p_str": "<0.0001",
+      "e_common_pt": "5.48",
+      "e_common_ci": "3.24"
+    },
+    "cox_early_0_3_any": {
+      "raw_est": 3.64752345758567,
+      "raw_lo": 2.3907650352837,
+      "raw_hi": 5.5649246903341,
+      "raw_p": 1.92547095113988e-09,
+      "est_2dp": "3.65",
+      "ci_2dp": "2.39–5.56",
+      "est_ci": "3.65 (2.39–5.56)",
+      "p_str": "<0.0001",
+      "e_common_pt": "4.26",
+      "e_common_ci": "3.04"
+    },
+    "cox_late_gt3_any": {
+      "raw_est": 1.65159199945636,
+      "raw_lo": 0.961494003679239,
+      "raw_hi": 2.83699754988616,
+      "raw_p": 0.0691088814968543,
+      "est_2dp": "1.65",
+      "ci_2dp": "0.96–2.84",
+      "est_ci": "1.65 (0.96–2.84)",
+      "p_str": "0.07",
+      "e_common_pt": "2.18",
+      "e_common_ci": "1.00"
+    },
+    "cox_early_0_3_sw": {
+      "raw_est": 3.81908980472097,
+      "raw_lo": 1.7139224848508,
+      "raw_hi": 8.5099805069617,
+      "raw_p": 0.00104567742442945,
+      "est_2dp": "3.82",
+      "ci_2dp": "1.71–8.51",
+      "est_ci": "3.82 (1.71–8.51)",
+      "p_str": "0.0010",
+      "e_common_pt": "4.41",
+      "e_common_ci": "2.26"
+    },
+    "cox_late_gt3_sw": {
+      "raw_est": 1.85875311678849,
+      "raw_lo": 0.86389375584874,
+      "raw_hi": 3.99929172514572,
+      "raw_p": 0.112803871560066,
+      "est_2dp": "1.86",
+      "ci_2dp": "0.86–4.00",
+      "est_ci": "1.86 (0.86–4.00)",
+      "p_str": "0.11",
+      "e_common_pt": "2.44",
+      "e_common_ci": "1.00"
+    },
+    "cox_2hop_any": {
+      "raw_est": 2.7576567152876,
+      "raw_lo": 2.00440177884366,
+      "raw_hi": 3.79398513792875,
+      "raw_p": 4.61249469375511e-10,
+      "est_2dp": "2.76",
+      "ci_2dp": "2.00–3.79",
+      "est_ci": "2.76 (2.00–3.79)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.42",
+      "e_common_ci": "2.61"
+    },
+    "cox_2hop_sw": {
+      "raw_est": 3.39563095986665,
+      "raw_lo": 1.99882092225322,
+      "raw_hi": 5.76855559556934,
+      "raw_p": 6.14317264231064e-06,
+      "est_2dp": "3.40",
+      "ci_2dp": "2.00–5.77",
+      "est_ci": "3.40 (2.00–5.77)",
+      "p_str": "<0.0001",
+      "e_common_pt": "4.03",
+      "e_common_ci": "2.61"
+    },
+    "cox19_any": {
+      "raw_est": 5.28868804494531,
+      "raw_lo": 2.12978587259152,
+      "raw_hi": 13.132879505259,
+      "raw_p": 0.000331826925676809,
+      "est_2dp": "5.29",
+      "ci_2dp": "2.13–13.13",
+      "est_ci": "5.29 (2.13–13.13)",
+      "p_str": "<0.001",
+      "e_common_pt": "5.58",
+      "e_common_ci": "2.76"
+    },
+    "tvc_init_any": {
+      "raw_est": 2.37553118244415,
+      "raw_lo": 1.51980102949085,
+      "raw_hi": 3.71308367954917,
+      "raw_p": 0.000146585029409063,
+      "est_2dp": "2.38",
+      "ci_2dp": "1.52–3.71",
+      "est_ci": "2.38 (1.52–3.71)",
+      "p_str": "<0.001",
+      "e_common_pt": "3.03",
+      "e_common_ci": "2.01"
+    },
+    "tvc_init_sw": {
+      "raw_est": 2.2168193978068,
+      "raw_lo": 1.27291711335001,
+      "raw_hi": 3.8606506197087,
+      "raw_p": 0.0049156241528562,
+      "est_2dp": "2.22",
+      "ci_2dp": "1.27–3.86",
+      "est_ci": "2.22 (1.27–3.86)",
+      "p_str": "0.0049",
+      "e_common_pt": "2.85",
+      "e_common_ci": "1.65"
+    },
+    "tvc_init_hw": {
+      "raw_est": 2.66009036713871,
+      "raw_lo": 1.37476819861127,
+      "raw_hi": 5.14710826777353,
+      "raw_p": 0.00367194818815539,
+      "est_2dp": "2.66",
+      "ci_2dp": "1.37–5.15",
+      "est_ci": "2.66 (1.37–5.15)",
+      "p_str": "0.0037",
+      "e_common_pt": "3.32",
+      "e_common_ci": "1.80"
+    },
+    "tvc_vis_any": {
+      "raw_est": 2.89714068433116,
+      "raw_lo": 2.0992257824866,
+      "raw_hi": 3.99834272941547,
+      "raw_p": 9.69733532286212e-11,
+      "est_2dp": "2.90",
+      "ci_2dp": "2.10–4.00",
+      "est_ci": "2.90 (2.10–4.00)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.56",
+      "e_common_ci": "2.72"
+    },
+    "tvc_vis_sw": {
+      "raw_est": 3.44447933973389,
+      "raw_lo": 2.23571255581101,
+      "raw_hi": 5.30678145140612,
+      "raw_p": 2.04183803652728e-08,
+      "est_2dp": "3.44",
+      "ci_2dp": "2.24–5.31",
+      "est_ci": "3.44 (2.24–5.31)",
+      "p_str": "<0.0001",
+      "e_common_pt": "4.07",
+      "e_common_ci": "2.87"
+    },
+    "ag_any_lin": {
+      "raw_est": 3.06507588853021,
+      "raw_lo": 2.02893865112225,
+      "raw_hi": 4.63034710155126,
+      "raw_p": 1.0309902268808e-07,
+      "est_2dp": "3.07",
+      "ci_2dp": "2.03–4.63",
+      "est_ci": "3.07 (2.03–4.63)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.72",
+      "e_common_ci": "2.64"
+    },
+    "ag_sw_off_mod": {
+      "raw_est": 2.83759675155455,
+      "raw_lo": 1.72952184632525,
+      "raw_hi": 4.65559619356129,
+      "raw_p": 3.64858083378108e-05,
+      "est_2dp": "2.84",
+      "ci_2dp": "1.73–4.66",
+      "est_ci": "2.84 (1.73–4.66)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.50",
+      "e_common_ci": "2.28"
+    },
+    "ag_sw_aug_mod": {
+      "raw_est": 3.32428052062302,
+      "raw_lo": 1.95699660243744,
+      "raw_hi": 5.64683707985484,
+      "raw_p": 8.84614808620883e-06,
+      "est_2dp": "3.32",
+      "ci_2dp": "1.96–5.65",
+      "est_ci": "3.32 (1.96–5.65)",
+      "p_str": "<0.0001",
+      "e_common_pt": "3.96",
+      "e_common_ci": "2.56"
+    }
+  },
+  "formatted_std_rd": {
+    "any_5yr_init": {
+      "pp_1dp": "18.6",
+      "pp_2dp": "18.65",
+      "dev_ci_2dp": "12.54–25.91",
+      "lin_ci_2dp": "11.07–24.07",
+      "dev_ci_1dp": "12.5–25.9",
+      "lin_ci_1dp": "11.1–24.1"
+    },
+    "official_sw_10yr_init": {
+      "pp_1dp": "9.7",
+      "pp_2dp": "9.75",
+      "dev_ci_2dp": "4.19–15.28",
+      "lin_ci_2dp": "2.92–16.64",
+      "dev_ci_1dp": "4.2–15.3",
+      "lin_ci_1dp": "2.9–16.6"
+    },
+    "official_sw_5yr_init": {
+      "pp_1dp": "10.4",
+      "pp_2dp": "10.40",
+      "dev_ci_2dp": "4.94–15.78",
+      "lin_ci_2dp": "2.72–17.44",
+      "dev_ci_1dp": "4.9–15.8",
+      "lin_ci_1dp": "2.7–17.4"
+    },
+    "official_sw_10yr_vis": {
+      "pp_1dp": "9.5",
+      "pp_2dp": "9.46",
+      "dev_ci_2dp": "4.11–15.48",
+      "lin_ci_2dp": "3.32–15.65",
+      "dev_ci_1dp": "4.1–15.5",
+      "lin_ci_1dp": "3.3–15.6"
+    }
+  },
+  "formatted_maude_logit": {
+    "pure_brachy": {
+      "raw_est": 2.49668221203135,
+      "raw_lo": 2.0590832845999,
+      "raw_hi": 3.02728020497966,
+      "raw_p": 1.32455854388669e-20,
+      "est_2dp": "2.50",
+      "ci_2dp": "2.06–3.03",
+      "est_ci": "2.50 (2.06–3.03)",
+      "p_str": "<0.0001",
+      "e_common_pt": null,
+      "e_common_ci": null
+    },
+    "pure_particle": {
+      "raw_est": 1.87183798958252,
+      "raw_lo": 1.40363028501141,
+      "raw_hi": 2.49622532133942,
+      "raw_p": 1.96671871007497e-05,
+      "est_2dp": "1.87",
+      "ci_2dp": "1.40–2.50",
+      "est_ci": "1.87 (1.40–2.50)",
+      "p_str": "<0.0001",
+      "e_common_pt": null,
+      "e_common_ci": null
+    },
+    "pure_tps": {
+      "raw_est": 1.02599452695689,
+      "raw_lo": 0.820867857478914,
+      "raw_hi": 1.2823803000138,
+      "raw_p": 0.821592758786823,
+      "est_2dp": "1.03",
+      "ci_2dp": "0.82–1.28",
+      "est_ci": "1.03 (0.82–1.28)",
+      "p_str": "0.82",
+      "e_common_pt": null,
+      "e_common_ci": null
+    },
+    "pure_mfr_src": {
+      "raw_est": 0.308749579696004,
+      "raw_lo": 0.256333221040529,
+      "raw_hi": 0.371884309710239,
+      "raw_p": 3.32809254378937e-35,
+      "est_2dp": "0.31",
+      "ci_2dp": "0.26–0.37",
+      "est_ci": "0.31 (0.26–0.37)",
+      "p_str": "<0.0001",
+      "e_common_pt": null,
+      "e_common_ci": null
+    },
+    "pure_era": {
+      "raw_est": 0.971784875495655,
+      "raw_lo": 0.827297893014002,
+      "raw_hi": 1.14150640563292,
+      "raw_p": 0.727469863770875,
+      "est_2dp": "0.97",
+      "ci_2dp": "0.83–1.14",
+      "est_ci": "0.97 (0.83–1.14)",
+      "p_str": "0.73",
+      "e_common_pt": null,
+      "e_common_ci": null
+    },
+    "official_brachy": {
+      "raw_est": 3.68975079548248,
+      "raw_lo": 3.0903334415694,
+      "raw_hi": 4.40543429703484,
+      "raw_p": 3.15241879665677e-47,
+      "est_2dp": "3.69",
+      "ci_2dp": "3.09–4.41",
+      "est_ci": "3.69 (3.09–4.41)",
+      "p_str": "<0.0001",
+      "e_common_pt": null,
+      "e_common_ci": null
+    },
+    "modern_pure_brachy": {
+      "raw_est": 0.946858235130005,
+      "raw_lo": 0.669824852865175,
+      "raw_hi": 1.33847006959887,
+      "raw_p": 0.757162371115653,
+      "est_2dp": "0.95",
+      "ci_2dp": "0.67–1.34",
+      "est_ci": "0.95 (0.67–1.34)",
+      "p_str": "0.76",
+      "e_common_pt": null,
+      "e_common_ci": null
+    },
+    "jaq_vs_iye_all": {
+      "raw_est": 3.17639519240733,
+      "raw_lo": 2.42592427571683,
+      "raw_hi": 4.15902776494005,
+      "raw_p": 4.3019876510147e-17,
+      "est_2dp": "3.18",
+      "ci_2dp": "2.43–4.16",
+      "est_ci": "3.18 (2.43–4.16)",
+      "p_str": "<0.0001",
+      "e_common_pt": null,
+      "e_common_ci": null
+    },
+    "jaq_vs_iye_modern": {
+      "raw_est": 3.03652701655352,
+      "raw_lo": 1.65248080937026,
+      "raw_hi": 5.57979025836509,
+      "raw_p": 0.000346203885252677,
+      "est_2dp": "3.04",
+      "ci_2dp": "1.65–5.58",
+      "est_ci": "3.04 (1.65–5.58)",
+      "p_str": "<0.001",
+      "e_common_pt": null,
+      "e_common_ci": null
+    }
+  },
+  "cross_border_formatted": {
+    "uk_vs_fda_unified_180d": {
+      "matched": "112/165 (67.9%)",
+      "med_iqr": "+19.0 d (−7.5 to 43.0)",
+      "abs_med": "37.0 d",
+      "src_first_pct": "68.8",
+      "sync_30_90": "43.8% / 79.5%",
+      "p_str": "0.0028"
+    },
+    "uk_vs_fda_unified_90d": {
+      "matched": "102/165 (61.8%)",
+      "med_iqr": "+17.0 d (−0.8 to 37.8)",
+      "abs_med": "25.0 d",
+      "src_first_pct": "72.5",
+      "sync_30_90": "53.9% / 100.0%",
+      "p_str": "<0.001"
+    },
+    "uk_vs_fda_posted_180d": {
+      "matched": "51/165 (30.9%)",
+      "med_iqr": "+17.0 d (−19.0 to 51.0)",
+      "abs_med": "45.0 d",
+      "src_first_pct": "60.8",
+      "sync_30_90": "41.2% / 74.5%",
+      "p_str": "0.14"
+    },
+    "uk_vs_fda_created_180d": {
+      "matched": "76/165 (46.1%)",
+      "med_iqr": "+21.5 d (1.0 to 43.0)",
+      "abs_med": "36.5 d",
+      "src_first_pct": "76.3",
+      "sync_30_90": "44.7% / 78.9%",
+      "p_str": "<0.001"
+    },
+    "uk_vs_fda_init_180d": {
+      "matched": "116/165 (70.3%)",
+      "med_iqr": "−12.5 d (−38.3 to −4.0)",
+      "abs_med": "18.5 d",
+      "src_first_pct": "19.0",
+      "sync_30_90": "58.6% / 81.0%",
+      "p_str": "<0.0001"
+    },
+    "hc_vs_fda_unified_180d": {
+      "matched": "35/46 (76.1%)",
+      "med_iqr": "+9.0 d (−10.0 to 36.5)",
+      "abs_med": "35.0 d",
+      "src_first_pct": "60.0",
+      "sync_30_90": "48.6% / 77.1%",
+      "p_str": "0.63"
+    },
+    "hc_vs_fda_unified_90d": {
+      "matched": "33/46 (71.7%)",
+      "med_iqr": "+24.0 d (0.0 to 40.0)",
+      "abs_med": "30.0 d",
+      "src_first_pct": "72.7",
+      "sync_30_90": "51.5% / 100.0%",
+      "p_str": "0.012"
+    },
+    "hc_vs_fda_posted_180d": {
+      "matched": "20/46 (43.5%)",
+      "med_iqr": "+23.5 d (0.0 to 65.3)",
+      "abs_med": "32.5 d",
+      "src_first_pct": "70.0",
+      "sync_30_90": "50.0% / 85.0%",
+      "p_str": "0.09"
+    },
+    "hc_vs_fda_created_180d": {
+      "matched": "17/46 (37.0%)",
+      "med_iqr": "−9.0 d (−99.0 to 24.0)",
+      "abs_med": "35.0 d",
+      "src_first_pct": "41.2",
+      "sync_30_90": "47.1% / 70.6%",
+      "p_str": "0.20"
+    },
+    "hc_vs_uk_180d": {
+      "matched": "26/46 (56.5%)",
+      "med_iqr": "+8.0 d (−0.5 to 24.8)",
+      "abs_med": "14.0 d",
+      "src_first_pct": "73.1",
+      "sync_30_90": "65.4% / 80.8%",
+      "p_str": "0.08"
+    }
+  }
+}

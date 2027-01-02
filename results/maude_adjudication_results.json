@@ -1,0 +1,1015 @@
+{
+  "maude_total_official": 5581,
+  "maude_legacy_y90_sirt_kxk_n": 138,
+  "maude_legacy_y90_sirt_kxk_breakdown": {
+    "Injury": 81,
+    "Death": 34,
+    "Other": 14,
+    "": 5,
+    "Malfunction": 4
+  },
+  "maude_pure_non_sirt_total": 5443,
+  "maude_event_types_official": {
+    "Malfunction": 3848,
+    "Injury": 861,
+    "Other": 543,
+    "": 248,
+    "Death": 79,
+    "No answer provided": 2
+  },
+  "maude_event_types_pure": {
+    "Malfunction": 3844,
+    "Injury": 780,
+    "Other": 529,
+    "": 243,
+    "Death": 45,
+    "No answer provided": 2
+  },
+  "by_product_code_official": {
+    "IWB": {
+      "total": 214,
+      "Death": 4,
+      "Injury": 39,
+      "Malfunction": 123,
+      "Other_or_Blank": 48,
+      "injury_share_of_inj_plus_mal_pct": 24.1,
+      "severe_harm_share_of_classified_pct": 25.9,
+      "software_problem_pct": 17.3
+    },
+    "IWD": {
+      "total": 32,
+      "Death": 0,
+      "Injury": 2,
+      "Malfunction": 24,
+      "Other_or_Blank": 6,
+      "injury_share_of_inj_plus_mal_pct": 7.7,
+      "severe_harm_share_of_classified_pct": 7.7,
+      "software_problem_pct": 3.1
+    },
+    "IWH": {
+      "total": 4,
+      "Death": 0,
+      "Injury": 0,
+      "Malfunction": 3,
+      "Other_or_Blank": 1,
+      "injury_share_of_inj_plus_mal_pct": 0.0,
+      "severe_harm_share_of_classified_pct": 0.0,
+      "software_problem_pct": 0.0
+    },
+    "IXI": {
+      "total": 38,
+      "Death": 0,
+      "Injury": 2,
+      "Malfunction": 32,
+      "Other_or_Blank": 4,
+      "injury_share_of_inj_plus_mal_pct": 5.9,
+      "severe_harm_share_of_classified_pct": 5.9,
+      "software_problem_pct": 0.0
+    },
+    "IYE": {
+      "total": 3082,
+      "Death": 21,
+      "Injury": 324,
+      "Malfunction": 2292,
+      "Other_or_Blank": 445,
+      "injury_share_of_inj_plus_mal_pct": 12.4,
+      "severe_harm_share_of_classified_pct": 13.1,
+      "software_problem_pct": 31.6
+    },
+    "JAI": {
+      "total": 58,
+      "Death": 0,
+      "Injury": 17,
+      "Malfunction": 30,
+      "Other_or_Blank": 11,
+      "injury_share_of_inj_plus_mal_pct": 36.2,
+      "severe_harm_share_of_classified_pct": 36.2,
+      "software_problem_pct": 10.3
+    },
+    "JAQ": {
+      "total": 413,
+      "Death": 0,
+      "Injury": 116,
+      "Malfunction": 208,
+      "Other_or_Blank": 89,
+      "injury_share_of_inj_plus_mal_pct": 35.8,
+      "severe_harm_share_of_classified_pct": 35.8,
+      "software_problem_pct": 5.1
+    },
+    "KPQ": {
+      "total": 141,
+      "Death": 0,
+      "Injury": 15,
+      "Malfunction": 98,
+      "Other_or_Blank": 28,
+      "injury_share_of_inj_plus_mal_pct": 13.3,
+      "severe_harm_share_of_classified_pct": 13.3,
+      "software_problem_pct": 14.9
+    },
+    "KXK": {
+      "total": 609,
+      "Death": 41,
+      "Injury": 196,
+      "Malfunction": 314,
+      "Other_or_Blank": 58,
+      "injury_share_of_inj_plus_mal_pct": 38.4,
+      "severe_harm_share_of_classified_pct": 43.0,
+      "software_problem_pct": 0.7
+    },
+    "LHN": {
+      "total": 139,
+      "Death": 2,
+      "Injury": 29,
+      "Malfunction": 79,
+      "Other_or_Blank": 29,
+      "injury_share_of_inj_plus_mal_pct": 26.9,
+      "severe_harm_share_of_classified_pct": 28.2,
+      "software_problem_pct": 18.7
+    },
+    "MUJ": {
+      "total": 808,
+      "Death": 11,
+      "Injury": 96,
+      "Malfunction": 627,
+      "Other_or_Blank": 74,
+      "injury_share_of_inj_plus_mal_pct": 13.3,
+      "severe_harm_share_of_classified_pct": 14.6,
+      "software_problem_pct": 52.8
+    },
+    "ONL": {
+      "total": 1,
+      "Death": 0,
+      "Injury": 1,
+      "Malfunction": 0,
+      "Other_or_Blank": 0,
+      "injury_share_of_inj_plus_mal_pct": 100.0,
+      "severe_harm_share_of_classified_pct": 100.0,
+      "software_problem_pct": 0.0
+    },
+    "QVA": {
+      "total": 42,
+      "Death": 0,
+      "Injury": 24,
+      "Malfunction": 18,
+      "Other_or_Blank": 0,
+      "injury_share_of_inj_plus_mal_pct": 57.1,
+      "severe_harm_share_of_classified_pct": 57.1,
+      "software_problem_pct": 0.0
+    }
+  },
+  "by_product_code_pure": {
+    "IWB": {
+      "total": 214,
+      "Death": 4,
+      "Injury": 39,
+      "Malfunction": 123,
+      "Other_or_Blank": 48,
+      "injury_share_of_inj_plus_mal_pct": 24.1,
+      "severe_harm_share_of_classified_pct": 25.9,
+      "software_problem_pct": 17.3
+    },
+    "IWD": {
+      "total": 32,
+      "Death": 0,
+      "Injury": 2,
+      "Malfunction": 24,
+      "Other_or_Blank": 6,
+      "injury_share_of_inj_plus_mal_pct": 7.7,
+      "severe_harm_share_of_classified_pct": 7.7,
+      "software_problem_pct": 3.1
+    },
+    "IWH": {
+      "total": 4,
+      "Death": 0,
+      "Injury": 0,
+      "Malfunction": 3,
+      "Other_or_Blank": 1,
+      "injury_share_of_inj_plus_mal_pct": 0.0,
+      "severe_harm_share_of_classified_pct": 0.0,
+      "software_problem_pct": 0.0
+    },
+    "IXI": {
+      "total": 38,
+      "Death": 0,
+      "Injury": 2,
+      "Malfunction": 32,
+      "Other_or_Blank": 4,
+      "injury_share_of_inj_plus_mal_pct": 5.9,
+      "severe_harm_share_of_classified_pct": 5.9,
+      "software_problem_pct": 0.0
+    },
+    "IYE": {
+      "total": 3082,
+      "Death": 21,
+      "Injury": 324,
+      "Malfunction": 2292,
+      "Other_or_Blank": 445,
+      "injury_share_of_inj_plus_mal_pct": 12.4,
+      "severe_harm_share_of_classified_pct": 13.1,
+      "software_problem_pct": 31.6
+    },
+    "JAI": {
+      "total": 58,
+      "Death": 0,
+      "Injury": 17,
+      "Malfunction": 30,
+      "Other_or_Blank": 11,
+      "injury_share_of_inj_plus_mal_pct": 36.2,
+      "severe_harm_share_of_classified_pct": 36.2,
+      "software_problem_pct": 10.3
+    },
+    "JAQ": {
+      "total": 413,
+      "Death": 0,
+      "Injury": 116,
+      "Malfunction": 208,
+      "Other_or_Blank": 89,
+      "injury_share_of_inj_plus_mal_pct": 35.8,
+      "severe_harm_share_of_classified_pct": 35.8,
+      "software_problem_pct": 5.1
+    },
+    "KPQ": {
+      "total": 141,
+      "Death": 0,
+      "Injury": 15,
+      "Malfunction": 98,
+      "Other_or_Blank": 28,
+      "injury_share_of_inj_plus_mal_pct": 13.3,
+      "severe_harm_share_of_classified_pct": 13.3,
+      "software_problem_pct": 14.9
+    },
+    "KXK": {
+      "total": 471,
+      "Death": 7,
+      "Injury": 115,
+      "Malfunction": 310,
+      "Other_or_Blank": 39,
+      "injury_share_of_inj_plus_mal_pct": 27.1,
+      "severe_harm_share_of_classified_pct": 28.2,
+      "software_problem_pct": 0.8
+    },
+    "LHN": {
+      "total": 139,
+      "Death": 2,
+      "Injury": 29,
+      "Malfunction": 79,
+      "Other_or_Blank": 29,
+      "injury_share_of_inj_plus_mal_pct": 26.9,
+      "severe_harm_share_of_classified_pct": 28.2,
+      "software_problem_pct": 18.7
+    },
+    "MUJ": {
+      "total": 808,
+      "Death": 11,
+      "Injury": 96,
+      "Malfunction": 627,
+      "Other_or_Blank": 74,
+      "injury_share_of_inj_plus_mal_pct": 13.3,
+      "severe_harm_share_of_classified_pct": 14.6,
+      "software_problem_pct": 52.8
+    },
+    "ONL": {
+      "total": 1,
+      "Death": 0,
+      "Injury": 1,
+      "Malfunction": 0,
+      "Other_or_Blank": 0,
+      "injury_share_of_inj_plus_mal_pct": 100.0,
+      "severe_harm_share_of_classified_pct": 100.0,
+      "software_problem_pct": 0.0
+    },
+    "QVA": {
+      "total": 42,
+      "Death": 0,
+      "Injury": 24,
+      "Malfunction": 18,
+      "Other_or_Blank": 0,
+      "injury_share_of_inj_plus_mal_pct": 57.1,
+      "severe_harm_share_of_classified_pct": 57.1,
+      "software_problem_pct": 0.0
+    }
+  },
+  "by_modality_official": {
+    "Brachytherapy_Hardware": {
+      "total": 1023,
+      "Death": 41,
+      "Injury": 313,
+      "Malfunction": 522,
+      "Other_or_Blank": 147,
+      "injury_share_of_inj_plus_mal_pct": 37.5,
+      "severe_harm_share_of_classified_pct": 40.4,
+      "software_problem_pct": 2.4
+    },
+    "External_Beam_LINAC": {
+      "total": 3220,
+      "Death": 21,
+      "Injury": 367,
+      "Malfunction": 2372,
+      "Other_or_Blank": 460,
+      "injury_share_of_inj_plus_mal_pct": 13.4,
+      "severe_harm_share_of_classified_pct": 14.1,
+      "software_problem_pct": 30.5
+    },
+    "Particle_and_SRS": {
+      "total": 389,
+      "Death": 6,
+      "Injury": 70,
+      "Malfunction": 229,
+      "Other_or_Blank": 84,
+      "injury_share_of_inj_plus_mal_pct": 23.4,
+      "severe_harm_share_of_classified_pct": 24.9,
+      "software_problem_pct": 16.5
+    },
+    "TPS_and_AI_Software": {
+      "total": 949,
+      "Death": 11,
+      "Injury": 111,
+      "Malfunction": 725,
+      "Other_or_Blank": 102,
+      "injury_share_of_inj_plus_mal_pct": 13.3,
+      "severe_harm_share_of_classified_pct": 14.4,
+      "software_problem_pct": 47.2
+    }
+  },
+  "by_modality_pure": {
+    "Brachytherapy_Hardware": {
+      "total": 885,
+      "Death": 7,
+      "Injury": 232,
+      "Malfunction": 518,
+      "Other_or_Blank": 128,
+      "injury_share_of_inj_plus_mal_pct": 30.9,
+      "severe_harm_share_of_classified_pct": 31.6,
+      "software_problem_pct": 2.8
+    },
+    "External_Beam_LINAC": {
+      "total": 3220,
+      "Death": 21,
+      "Injury": 367,
+      "Malfunction": 2372,
+      "Other_or_Blank": 460,
+      "injury_share_of_inj_plus_mal_pct": 13.4,
+      "severe_harm_share_of_classified_pct": 14.1,
+      "software_problem_pct": 30.5
+    },
+    "Particle_and_SRS": {
+      "total": 389,
+      "Death": 6,
+      "Injury": 70,
+      "Malfunction": 229,
+      "Other_or_Blank": 84,
+      "injury_share_of_inj_plus_mal_pct": 23.4,
+      "severe_harm_share_of_classified_pct": 24.9,
+      "software_problem_pct": 16.5
+    },
+    "TPS_and_AI_Software": {
+      "total": 949,
+      "Death": 11,
+      "Injury": 111,
+      "Malfunction": 725,
+      "Other_or_Blank": 102,
+      "injury_share_of_inj_plus_mal_pct": 13.3,
+      "severe_harm_share_of_classified_pct": 14.4,
+      "software_problem_pct": 47.2
+    }
+  },
+  "severe_harm_logistic_models": {
+    "all_official": {
+      "label": "All_RT17_Official",
+      "n_classified": 4788,
+      "n_severe": 940,
+      "terms": {
+        "C(mod_cat)[T.TPS_and_AI_Software]": {
+          "aOR": 1.03,
+          "ci95_low": 0.82,
+          "ci95_high": 1.28,
+          "p_value": 0.8169615376853586,
+          "cluster_ci95_low": 0.64,
+          "cluster_ci95_high": 1.65,
+          "cluster_p_value": 0.9132779979511656,
+          "e_value_point": 1.13,
+          "e_value_ci": 1.0
+        },
+        "C(mod_cat)[T.Particle_and_SRS]": {
+          "aOR": 1.87,
+          "ci95_low": 1.4,
+          "ci95_high": 2.49,
+          "p_value": 1.95034107515694e-05,
+          "cluster_ci95_low": 0.97,
+          "cluster_ci95_high": 3.63,
+          "cluster_p_value": 0.06350360823590448,
+          "e_value_point": 2.08,
+          "e_value_ci": 1.65
+        },
+        "C(mod_cat)[T.Brachytherapy_Hardware]": {
+          "aOR": 3.69,
+          "ci95_low": 3.09,
+          "ci95_high": 4.41,
+          "p_value": 3.153634691572335e-47,
+          "cluster_ci95_low": 1.51,
+          "cluster_ci95_high": 9.03,
+          "cluster_p_value": 0.004248698545185849,
+          "e_value_point": 3.25,
+          "e_value_ci": 2.91
+        },
+        "era_2015_2026": {
+          "aOR": 0.82,
+          "ci95_low": 0.7,
+          "ci95_high": 0.96,
+          "p_value": 0.013275638918152324,
+          "cluster_ci95_low": 0.47,
+          "cluster_ci95_high": 1.44,
+          "cluster_p_value": 0.4864523019030942,
+          "e_value_point": 1.45,
+          "e_value_ci": 1.17
+        },
+        "is_mfr_report": {
+          "aOR": 0.32,
+          "ci95_low": 0.27,
+          "ci95_high": 0.38,
+          "p_value": 6.871888712698261e-35,
+          "cluster_ci95_low": 0.17,
+          "cluster_ci95_high": 0.62,
+          "cluster_p_value": 0.0006519490203084965,
+          "e_value_point": 2.93,
+          "e_value_ci": 2.61
+        }
+      },
+      "jaq_vs_iye_direct": {
+        "n": 2961,
+        "aOR": 3.18,
+        "ci95_low": 2.43,
+        "ci95_high": 4.16,
+        "p_value": 4.303030151673652e-17,
+        "e_value_point": 2.96,
+        "e_value_ci": 2.49
+      }
+    },
+    "pure_non_sirt": {
+      "label": "Pure_NonSIRT_Sensitivity",
+      "n_classified": 4669,
+      "n_severe": 825,
+      "terms": {
+        "C(mod_cat)[T.TPS_and_AI_Software]": {
+          "aOR": 1.03,
+          "ci95_low": 0.82,
+          "ci95_high": 1.28,
+          "p_value": 0.8215932680065372,
+          "cluster_ci95_low": 0.65,
+          "cluster_ci95_high": 1.61,
+          "cluster_p_value": 0.9115564643713796,
+          "e_value_point": 1.13,
+          "e_value_ci": 1.0
+        },
+        "C(mod_cat)[T.Particle_and_SRS]": {
+          "aOR": 1.87,
+          "ci95_low": 1.4,
+          "ci95_high": 2.5,
+          "p_value": 1.9667567633680307e-05,
+          "cluster_ci95_low": 0.95,
+          "cluster_ci95_high": 3.7,
+          "cluster_p_value": 0.07098246873602561,
+          "e_value_point": 2.08,
+          "e_value_ci": 1.65
+        },
+        "C(mod_cat)[T.Brachytherapy_Hardware]": {
+          "aOR": 2.5,
+          "ci95_low": 2.06,
+          "ci95_high": 3.03,
+          "p_value": 1.3247277418448383e-20,
+          "cluster_ci95_low": 1.63,
+          "cluster_ci95_high": 3.83,
+          "cluster_p_value": 2.8240358333483732e-05,
+          "e_value_point": 2.54,
+          "e_value_ci": 2.22
+        },
+        "era_2015_2026": {
+          "aOR": 0.97,
+          "ci95_low": 0.83,
+          "ci95_high": 1.14,
+          "p_value": 0.7274705288076929,
+          "cluster_ci95_low": 0.56,
+          "cluster_ci95_high": 1.68,
+          "cluster_p_value": 0.9180102581963401,
+          "e_value_point": 1.14,
+          "e_value_ci": 1.0
+        },
+        "is_mfr_report": {
+          "aOR": 0.31,
+          "ci95_low": 0.26,
+          "ci95_high": 0.37,
+          "p_value": 3.328596336224094e-35,
+          "cluster_ci95_low": 0.16,
+          "cluster_ci95_high": 0.6,
+          "cluster_p_value": 0.0005665926492475102,
+          "e_value_point": 3.0,
+          "e_value_ci": 2.66
+        }
+      },
+      "jaq_vs_iye_direct": {
+        "n": 2961,
+        "aOR": 3.18,
+        "ci95_low": 2.43,
+        "ci95_high": 4.16,
+        "p_value": 4.303030151673652e-17,
+        "e_value_point": 2.96,
+        "e_value_ci": 2.49
+      }
+    },
+    "modern_2015_2026_pure": {
+      "label": "Modern_2015_2026_Pure_RT",
+      "n_classified": 1783,
+      "n_severe": 307,
+      "terms": {
+        "C(mod_cat)[T.TPS_and_AI_Software]": {
+          "aOR": 0.99,
+          "ci95_low": 0.7,
+          "ci95_high": 1.41,
+          "p_value": 0.9743722149730413,
+          "cluster_ci95_low": 0.55,
+          "cluster_ci95_high": 1.79,
+          "cluster_p_value": 0.9849605863333745,
+          "e_value_point": 1.06,
+          "e_value_ci": 1.0
+        },
+        "C(mod_cat)[T.Particle_and_SRS]": {
+          "aOR": 1.58,
+          "ci95_low": 0.99,
+          "ci95_high": 2.55,
+          "p_value": 0.05741930806789629,
+          "cluster_ci95_low": 0.65,
+          "cluster_ci95_high": 3.89,
+          "cluster_p_value": 0.31514687152518783,
+          "e_value_point": 1.83,
+          "e_value_ci": 1.0
+        },
+        "C(mod_cat)[T.Brachytherapy_Hardware]": {
+          "aOR": 0.95,
+          "ci95_low": 0.67,
+          "ci95_high": 1.34,
+          "p_value": 0.7571624279864166,
+          "cluster_ci95_low": 0.38,
+          "cluster_ci95_high": 2.37,
+          "cluster_p_value": 0.9072242096350263,
+          "e_value_point": 1.2,
+          "e_value_ci": 1.0
+        },
+        "is_mfr_report": {
+          "aOR": 0.29,
+          "ci95_low": 0.21,
+          "ci95_high": 0.4,
+          "p_value": 1.6303419126559e-14,
+          "cluster_ci95_low": 0.12,
+          "cluster_ci95_high": 0.75,
+          "cluster_p_value": 0.010137010357725677,
+          "e_value_point": 3.09,
+          "e_value_ci": 2.53
+        }
+      },
+      "jaq_vs_iye_direct": {
+        "n": 1063,
+        "aOR": 3.04,
+        "ci95_low": 1.65,
+        "ci95_high": 5.58,
+        "p_value": 0.00034620430156207145,
+        "e_value_point": 2.88,
+        "e_value_ci": 1.89
+      }
+    }
+  },
+  "top_product_problems": [
+    {
+      "problem": "Computer Software Problem",
+      "count": 1903,
+      "pct_of_5581": 34.1
+    },
+    {
+      "problem": "Device Operates Differently Than Expected",
+      "count": 288,
+      "pct_of_5581": 5.2
+    },
+    {
+      "problem": "Use of Device Problem",
+      "count": 284,
+      "pct_of_5581": 5.1
+    },
+    {
+      "problem": "Improper or Incorrect Procedure or Method",
+      "count": 259,
+      "pct_of_5581": 4.6
+    },
+    {
+      "problem": "Application Program Problem: Dose Calculation Error",
+      "count": 249,
+      "pct_of_5581": 4.5
+    },
+    {
+      "problem": "Adverse Event Without Identified Device or Use Problem",
+      "count": 192,
+      "pct_of_5581": 3.4
+    },
+    {
+      "problem": "Unintended System Motion",
+      "count": 161,
+      "pct_of_5581": 2.9
+    },
+    {
+      "problem": "Unknown (for use when the device problem is not known)",
+      "count": 161,
+      "pct_of_5581": 2.9
+    },
+    {
+      "problem": "Other (for use when an appropriate device code cannot be identified)",
+      "count": 160,
+      "pct_of_5581": 2.9
+    },
+    {
+      "problem": "Break",
+      "count": 141,
+      "pct_of_5581": 2.5
+    },
+    {
+      "problem": "Device Displays Incorrect Message",
+      "count": 138,
+      "pct_of_5581": 2.5
+    },
+    {
+      "problem": "Insufficient Device Problem Information",
+      "count": 138,
+      "pct_of_5581": 2.5
+    },
+    {
+      "problem": "Display or Visual Feedback Problem",
+      "count": 136,
+      "pct_of_5581": 2.4
+    },
+    {
+      "problem": "Component Falling",
+      "count": 132,
+      "pct_of_5581": 2.4
+    },
+    {
+      "problem": "Physical Resistance/Sticking",
+      "count": 124,
+      "pct_of_5581": 2.2
+    }
+  ],
+  "annual_maude_pure_2003_2026": {
+    "2003": {
+      "total_pure": 119,
+      "Death": 2,
+      "Injury": 43,
+      "Malfunction": 61,
+      "software_problem_n": 34
+    },
+    "2004": {
+      "total_pure": 113,
+      "Death": 3,
+      "Injury": 38,
+      "Malfunction": 51,
+      "software_problem_n": 15
+    },
+    "2005": {
+      "total_pure": 72,
+      "Death": 1,
+      "Injury": 12,
+      "Malfunction": 32,
+      "software_problem_n": 14
+    },
+    "2006": {
+      "total_pure": 209,
+      "Death": 2,
+      "Injury": 28,
+      "Malfunction": 114,
+      "software_problem_n": 47
+    },
+    "2007": {
+      "total_pure": 228,
+      "Death": 2,
+      "Injury": 26,
+      "Malfunction": 136,
+      "software_problem_n": 43
+    },
+    "2008": {
+      "total_pure": 239,
+      "Death": 1,
+      "Injury": 36,
+      "Malfunction": 180,
+      "software_problem_n": 35
+    },
+    "2009": {
+      "total_pure": 264,
+      "Death": 0,
+      "Injury": 55,
+      "Malfunction": 137,
+      "software_problem_n": 25
+    },
+    "2010": {
+      "total_pure": 382,
+      "Death": 2,
+      "Injury": 53,
+      "Malfunction": 283,
+      "software_problem_n": 70
+    },
+    "2011": {
+      "total_pure": 476,
+      "Death": 3,
+      "Injury": 37,
+      "Malfunction": 379,
+      "software_problem_n": 39
+    },
+    "2012": {
+      "total_pure": 225,
+      "Death": 0,
+      "Injury": 22,
+      "Malfunction": 137,
+      "software_problem_n": 17
+    },
+    "2013": {
+      "total_pure": 212,
+      "Death": 3,
+      "Injury": 29,
+      "Malfunction": 112,
+      "software_problem_n": 19
+    },
+    "2014": {
+      "total_pure": 208,
+      "Death": 4,
+      "Injury": 41,
+      "Malfunction": 134,
+      "software_problem_n": 45
+    },
+    "2015": {
+      "total_pure": 150,
+      "Death": 0,
+      "Injury": 32,
+      "Malfunction": 100,
+      "software_problem_n": 47
+    },
+    "2016": {
+      "total_pure": 178,
+      "Death": 3,
+      "Injury": 19,
+      "Malfunction": 123,
+      "software_problem_n": 77
+    },
+    "2017": {
+      "total_pure": 202,
+      "Death": 4,
+      "Injury": 25,
+      "Malfunction": 170,
+      "software_problem_n": 73
+    },
+    "2018": {
+      "total_pure": 151,
+      "Death": 3,
+      "Injury": 25,
+      "Malfunction": 121,
+      "software_problem_n": 64
+    },
+    "2019": {
+      "total_pure": 142,
+      "Death": 0,
+      "Injury": 18,
+      "Malfunction": 123,
+      "software_problem_n": 60
+    },
+    "2020": {
+      "total_pure": 146,
+      "Death": 2,
+      "Injury": 14,
+      "Malfunction": 123,
+      "software_problem_n": 65
+    },
+    "2021": {
+      "total_pure": 174,
+      "Death": 0,
+      "Injury": 15,
+      "Malfunction": 140,
+      "software_problem_n": 55
+    },
+    "2022": {
+      "total_pure": 129,
+      "Death": 0,
+      "Injury": 29,
+      "Malfunction": 100,
+      "software_problem_n": 33
+    },
+    "2023": {
+      "total_pure": 225,
+      "Death": 0,
+      "Injury": 35,
+      "Malfunction": 190,
+      "software_problem_n": 157
+    },
+    "2024": {
+      "total_pure": 109,
+      "Death": 1,
+      "Injury": 21,
+      "Malfunction": 84,
+      "software_problem_n": 58
+    },
+    "2025": {
+      "total_pure": 155,
+      "Death": 0,
+      "Injury": 24,
+      "Malfunction": 130,
+      "software_problem_n": 64
+    },
+    "2026": {
+      "total_pure": 112,
+      "Death": 1,
+      "Injury": 36,
+      "Malfunction": 72,
+      "software_problem_n": 28
+    }
+  },
+  "death_adjudication_all_79": {
+    "n_total": 79,
+    "pipeline_agreement_exact_pct": 84.8,
+    "pipeline_cohen_kappa": 0.79,
+    "consensus_counts": {
+      "Discordant_Computational_Pipelines": 11,
+      "Device_or_Delivery_Attributed_Fatal_Event": 15,
+      "Literature_or_Trial_Surveillance_No_Device_Failure": 10,
+      "Disease_Progression_or_Clinical_Complication_No_Malfunction": 8,
+      "Unverified_Allegation_or_Insufficient_Info": 1,
+      "Legacy_Y90_SIRT_Miscoded_KXK": 34
+    },
+    "consensus_by_modality": {
+      "Brachytherapy_Hardware": {
+        "Legacy_Y90_SIRT_Miscoded_KXK": 34,
+        "Disease_Progression_or_Clinical_Complication_No_Malfunction": 2,
+        "Discordant_Computational_Pipelines": 3,
+        "Literature_or_Trial_Surveillance_No_Device_Failure": 2
+      },
+      "External_Beam_LINAC": {
+        "Discordant_Computational_Pipelines": 5,
+        "Device_or_Delivery_Attributed_Fatal_Event": 9,
+        "Literature_or_Trial_Surveillance_No_Device_Failure": 5,
+        "Disease_Progression_or_Clinical_Complication_No_Malfunction": 1,
+        "Unverified_Allegation_or_Insufficient_Info": 1
+      },
+      "Particle_and_SRS": {
+        "Device_or_Delivery_Attributed_Fatal_Event": 3,
+        "Disease_Progression_or_Clinical_Complication_No_Malfunction": 1,
+        "Discordant_Computational_Pipelines": 1,
+        "Literature_or_Trial_Surveillance_No_Device_Failure": 1
+      },
+      "TPS_and_AI_Software": {
+        "Discordant_Computational_Pipelines": 2,
+        "Device_or_Delivery_Attributed_Fatal_Event": 3,
+        "Literature_or_Trial_Surveillance_No_Device_Failure": 2,
+        "Disease_Progression_or_Clinical_Complication_No_Malfunction": 4
+      }
+    }
+  },
+  "malfunction_adjudication_300": {
+    "n_sampled": 300,
+    "random_seed": 20260401,
+    "strata_quotas": {
+      "External_Beam_LINAC": 100,
+      "TPS_and_AI_Software": 80,
+      "Brachytherapy_Hardware": 70,
+      "Particle_and_SRS": 50
+    },
+    "pipeline_agreement_exact_pct": 81.7,
+    "pipeline_agreement_within1_pct": 96.3,
+    "pipeline_cohen_kappa_unweighted": 0.633,
+    "pipeline_cohen_kappa_quadratic": 0.567,
+    "pipeline_cohen_kappa_binary_reached_patient": 0.519,
+    "structured_imdrf_vs_consensus_kappa_quadratic": 0.377,
+    "structured_imdrf_vs_consensus_kappa_binary_reached_patient": 0.34,
+    "consensus_counts": {
+      "Level_2": 100,
+      "Level_1": 184,
+      "Level_3": 11,
+      "Level_4": 3,
+      "Level_0": 2
+    },
+    "unweighted_reached_patient_L3_L4_n": 14,
+    "unweighted_reached_patient_L3_L4_pct": 4.7,
+    "unweighted_severe_L4_n": 3,
+    "unweighted_severe_L4_pct": 1.0,
+    "unweighted_latent_hazard_L2_n": 100,
+    "unweighted_latent_hazard_L2_pct": 33.3,
+    "modality_weighted_reached_patient_pct": 7.0,
+    "modality_weighted_severe_L4_pct": 1.9,
+    "by_modality": {
+      "External_Beam_LINAC": {
+        "n": 100,
+        "Level_4": 3,
+        "Level_3": 7,
+        "Level_2": 39,
+        "Level_1": 51,
+        "Level_0": 0,
+        "reached_patient_L3_L4_n": 10,
+        "reached_patient_L3_L4_pct": 10.0,
+        "reached_patient_ci95_low": 5.5,
+        "reached_patient_ci95_high": 17.4,
+        "severe_harm_L4_pct": 3.0,
+        "latent_hazard_L2_pct": 39.0
+      },
+      "TPS_and_AI_Software": {
+        "n": 80,
+        "Level_4": 0,
+        "Level_3": 2,
+        "Level_2": 51,
+        "Level_1": 27,
+        "Level_0": 0,
+        "reached_patient_L3_L4_n": 2,
+        "reached_patient_L3_L4_pct": 2.5,
+        "reached_patient_ci95_low": 0.7,
+        "reached_patient_ci95_high": 8.7,
+        "severe_harm_L4_pct": 0.0,
+        "latent_hazard_L2_pct": 63.8
+      },
+      "Brachytherapy_Hardware": {
+        "n": 70,
+        "Level_4": 0,
+        "Level_3": 1,
+        "Level_2": 2,
+        "Level_1": 66,
+        "Level_0": 1,
+        "reached_patient_L3_L4_n": 1,
+        "reached_patient_L3_L4_pct": 1.4,
+        "reached_patient_ci95_low": 0.3,
+        "reached_patient_ci95_high": 7.7,
+        "severe_harm_L4_pct": 0.0,
+        "latent_hazard_L2_pct": 2.9
+      },
+      "Particle_and_SRS": {
+        "n": 50,
+        "Level_4": 0,
+        "Level_3": 1,
+        "Level_2": 8,
+        "Level_1": 40,
+        "Level_0": 1,
+        "reached_patient_L3_L4_n": 1,
+        "reached_patient_L3_L4_pct": 2.0,
+        "reached_patient_ci95_low": 0.4,
+        "reached_patient_ci95_high": 10.5,
+        "severe_harm_L4_pct": 0.0,
+        "latent_hazard_L2_pct": 16.0
+      }
+    },
+    "modality_chi2": 9.69,
+    "modality_chi2_p": 0.021425520529317194,
+    "workflow_stage_counts_300": {
+      "Treatment_Delivery_and_RV_Software": 95,
+      "Delivery_Hardware_and_Mechanical_Systems": 40,
+      "Imaging_Simulation_and_Contouring": 25,
+      "Treatment_Planning_and_TPS_Software": 71,
+      "Brachytherapy_Applicator_and_Source_Delivery": 69
+    }
+  },
+  "malfunction_full_corpus_3844_verification": {
+    "n_pure_malfunctions": 3844,
+    "consensus_counts": {
+      "Level_0": 41,
+      "Level_1": 2323,
+      "Level_3": 192,
+      "Level_2": 1229,
+      "Level_4": 59
+    },
+    "reached_patient_L3_L4_pct": 6.5,
+    "severe_L4_pct": 1.5,
+    "latent_hazard_L2_pct": 32.0,
+    "by_modality": {
+      "External_Beam_LINAC": {
+        "Level_0": 25,
+        "Level_1": 1426,
+        "Level_3": 136,
+        "Level_2": 732,
+        "Level_4": 53
+      },
+      "TPS_and_AI_Software": {
+        "Level_0": 6,
+        "Level_2": 424,
+        "Level_1": 271,
+        "Level_3": 24
+      },
+      "Brachytherapy_Hardware": {
+        "Level_3": 21,
+        "Level_1": 458,
+        "Level_2": 31,
+        "Level_4": 4,
+        "Level_0": 4
+      },
+      "Particle_and_SRS": {
+        "Level_1": 168,
+        "Level_2": 42,
+        "Level_3": 11,
+        "Level_0": 6,
+        "Level_4": 2
+      }
+    },
+    "workflow_stage_counts": {
+      "Treatment_Delivery_and_RV_Software": 1822,
+      "Delivery_Hardware_and_Mechanical_Systems": 511,
+      "Treatment_Planning_and_TPS_Software": 696,
+      "Imaging_Simulation_and_Contouring": 305,
+      "Brachytherapy_Applicator_and_Source_Delivery": 510
+    }
+  }
+}

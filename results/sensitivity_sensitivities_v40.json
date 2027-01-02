@@ -1,0 +1,511 @@
+{
+  "r_sensitivities": {
+    "fg_sw_year_spline_3df": {
+      "n": 1077,
+      "events": 108,
+      "est": 2.16591884691587,
+      "lo": 1.38618604078371,
+      "hi": 3.38425313298718,
+      "p": 0.000688390135886157,
+      "se": 0.227698245285467,
+      "est_2dp": "2.17",
+      "ci_2dp": "1.39\u20133.38",
+      "est_ci": "2.17 (1.39\u20133.38)",
+      "p_str": "< 0.001",
+      "e_common_pt": "2.80",
+      "e_common_ci": "1.82",
+      "e_common_str": "2.80 / 1.82"
+    },
+    "cox_sw_year_spline_3df": {
+      "n": 1077,
+      "events": 108,
+      "est": 2.41316128535795,
+      "lo": 1.27186265929038,
+      "hi": 4.57859765487531,
+      "p": 0.00701873080071262,
+      "se": 0.326762825386819,
+      "est_2dp": "2.41",
+      "ci_2dp": "1.27\u20134.58",
+      "est_ci": "2.41 (1.27\u20134.58)",
+      "p_str": "0.0070",
+      "e_common_pt": "3.07",
+      "e_common_ci": "1.64",
+      "e_common_str": "3.07 / 1.64"
+    },
+    "fg_sw_any_pred_ge2003": {
+      "n": 720,
+      "events": 87,
+      "est": 2.27726940012838,
+      "lo": 1.46000175124824,
+      "hi": 3.55202034266554,
+      "p": 0.000285013950033924,
+      "se": 0.226805846176195,
+      "est_2dp": "2.28",
+      "ci_2dp": "1.46\u20133.55",
+      "est_ci": "2.28 (1.46\u20133.55)",
+      "p_str": "< 0.001",
+      "e_common_pt": "2.92",
+      "e_common_ci": "1.92",
+      "e_common_str": "2.92 / 1.92"
+    },
+    "cox_sw_any_pred_ge2003": {
+      "n": 720,
+      "events": 87,
+      "est": 2.59809883441032,
+      "lo": 1.38614457012923,
+      "hi": 4.86970673826246,
+      "p": 0.00289490201340088,
+      "se": 0.320537631246118,
+      "est_2dp": "2.60",
+      "ci_2dp": "1.39\u20134.87",
+      "est_ci": "2.60 (1.39\u20134.87)",
+      "p_str": "0.0029",
+      "e_common_pt": "3.26",
+      "e_common_ci": "1.82",
+      "e_common_str": "3.26 / 1.82"
+    },
+    "fg_sw_all_pred_ge2003": {
+      "n": 620,
+      "events": 77,
+      "est": 2.227563425753,
+      "lo": 1.37847653455917,
+      "hi": 3.59965417716686,
+      "p": 0.0010722222854767,
+      "se": 0.244861951545455,
+      "est_2dp": "2.23",
+      "ci_2dp": "1.38\u20133.60",
+      "est_ci": "2.23 (1.38\u20133.60)",
+      "p_str": "0.0011",
+      "e_common_pt": "2.86",
+      "e_common_ci": "1.81",
+      "e_common_str": "2.86 / 1.81"
+    },
+    "cox_sw_all_pred_ge2003": {
+      "n": 620,
+      "events": 77,
+      "est": 2.5611154089582,
+      "lo": 1.25024511439528,
+      "hi": 5.24642093176724,
+      "p": 0.0101570582186288,
+      "se": 0.365869003375608,
+      "est_2dp": "2.56",
+      "ci_2dp": "1.25\u20135.25",
+      "est_ci": "2.56 (1.25\u20135.25)",
+      "p_str": "0.010",
+      "e_common_pt": "3.22",
+      "e_common_ci": "1.61",
+      "e_common_str": "3.22 / 1.61"
+    },
+    "fg_sw_pending16_as_sw": {
+      "n": 1077,
+      "events": 124,
+      "est": 2.93401721426274,
+      "lo": 1.986679825898,
+      "hi": 4.33308724504663,
+      "p": 6.27640910321041e-08,
+      "se": 0.198932515667051,
+      "est_2dp": "2.93",
+      "ci_2dp": "1.99\u20134.33",
+      "est_ci": "2.93 (1.99\u20134.33)",
+      "p_str": "< 0.0001",
+      "e_common_pt": "3.60",
+      "e_common_ci": "2.59",
+      "e_common_str": "3.60 / 2.59"
+    },
+    "fg_sw_pending16_as_hw": {
+      "n": 1077,
+      "events": 108,
+      "est": 2.63942353519503,
+      "lo": 1.72916477254267,
+      "hi": 4.02885642176102,
+      "p": 6.85992511300863e-06,
+      "se": 0.215776547930055,
+      "est_2dp": "2.64",
+      "ci_2dp": "1.73\u20134.03",
+      "est_ci": "2.64 (1.73\u20134.03)",
+      "p_str": "< 0.0001",
+      "e_common_pt": "3.30",
+      "e_common_ci": "2.28",
+      "e_common_str": "3.30 / 2.28"
+    },
+    "cox_2019_2026_any": {
+      "n": 299,
+      "events": 34,
+      "est": 5.28868804494531,
+      "lo": 2.12975027675737,
+      "hi": 13.1330990032002,
+      "p": 0.000331826925676809,
+      "se": 0.464064018671322,
+      "est_2dp": "5.29",
+      "ci_2dp": "2.13\u201313.13",
+      "est_ci": "5.29 (2.13\u201313.13)",
+      "p_str": "< 0.001",
+      "e_common_pt": "5.58",
+      "e_common_ci": "2.76",
+      "e_common_str": "5.58 / 2.76"
+    },
+    "cox_2020_2026_any": {
+      "n": 272,
+      "events": 27,
+      "est": 4.6657357876774,
+      "lo": 1.82794947453276,
+      "hi": 11.909021963519,
+      "p": 0.00127439614134245,
+      "se": 0.478087099021821,
+      "est_2dp": "4.67",
+      "ci_2dp": "1.83\u201311.91",
+      "est_ci": "4.67 (1.83\u201311.91)",
+      "p_str": "0.0013",
+      "e_common_pt": "5.10",
+      "e_common_ci": "2.40",
+      "e_common_str": "5.10 / 2.40"
+    },
+    "followup_accounting": {
+      "potential_total_device_years": 13421.3661875427,
+      "potential_median_yr": 12.6461327857632,
+      "potential_iqr_yr": [
+        6.64476386036961,
+        18.4202600958248
+      ],
+      "observed_at_risk_total_device_years": 10859.561943874,
+      "observed_at_risk_median_yr": 9.08418891170431,
+      "observed_at_risk_iqr_yr": [
+        3.13757700205339,
+        16.9226557152635
+      ],
+      "at_risk_10yr_n": 508,
+      "at_risk_10yr_pct": 47.1680594243268
+    }
+  },
+  "a20_01_classifier_reconciliation": {
+    "total_records": 1025,
+    "finalized_n": 887,
+    "finalized_official_sw": 473,
+    "finalized_official_hw": 414,
+    "pending_n": 138,
+    "text_only_validation_on_finalized": {
+      "tp": 441,
+      "fn": 32,
+      "tn": 254,
+      "fp": 160,
+      "text_predicted_sw_among_finalized": 601,
+      "sensitivity_pct": "93.2",
+      "specificity_pct": "61.4",
+      "accuracy_pct": "78.4",
+      "ppv_pct": "73.4"
+    },
+    "hybrid_imputation_rule": "Preserve official FDA root cause on all 887 finalized records; apply validated text regex exclusively to the 138 Under-Investigation/Pending records.",
+    "pending_imputed_sw": 84,
+    "pending_imputed_hw": 54,
+    "hybrid_total_sw": 557,
+    "hybrid_total_hw": 468,
+    "hybrid_total_sw_pct": "54.3"
+  },
+  "a20_02_timestamp_fields": {
+    "overlap_count_all_1025": 0,
+    "posted_2003_2014": 572,
+    "created_2003_2014": 0,
+    "posted_2015_2022": 90,
+    "created_2015_2022": 214,
+    "posted_2023_2026": 149,
+    "created_2023_2026": 0
+  },
+  "a20_09_cross_border_audit": {
+    "uk_vs_fda": {
+      "n_primary": 112,
+      "unique_fda_events": 112,
+      "fda_reused_count": 0,
+      "posted_only_fixed": {
+        "n": 44,
+        "median_days": "15.5",
+        "iqr": [
+          "-17.5",
+          "49.3"
+        ],
+        "abs_median_days": "42.0",
+        "sync_30d_pct": "43.2",
+        "sync_90d_pct": "77.3",
+        "wilcoxon_p": 0.2537877841176799,
+        "p_str": "0.25"
+      },
+      "created_only_fixed": {
+        "n": 68,
+        "median_days": "21.5",
+        "iqr": [
+          "0.8",
+          "43.0"
+        ],
+        "abs_median_days": "36.5",
+        "sync_30d_pct": "44.1",
+        "sync_90d_pct": "80.9",
+        "wilcoxon_p": 0.0026295868280187488,
+        "p_str": "0.0026"
+      },
+      "within_90d_fixed": {
+        "n": 89,
+        "median_days": "20.0",
+        "iqr": [
+          "0.0",
+          "39.0"
+        ],
+        "abs_median_days": "25.0",
+        "sync_30d_pct": "55.1",
+        "sync_90d_pct": "100.0",
+        "wilcoxon_p": 6.039348645040933e-06,
+        "p_str": "< 0.0001"
+      }
+    },
+    "hc_vs_fda": {
+      "n_primary": 35,
+      "unique_fda_events": 35,
+      "fda_reused_count": 0,
+      "posted_only_fixed": {
+        "n": 18,
+        "median_days": "27.5",
+        "iqr": [
+          "3.8",
+          "65.8"
+        ],
+        "abs_median_days": "34.0",
+        "sync_30d_pct": "50.0",
+        "sync_90d_pct": "83.3",
+        "wilcoxon_p": 0.050537109375,
+        "p_str": "0.05"
+      },
+      "created_only_fixed": {
+        "n": 17,
+        "median_days": "-9.0",
+        "iqr": [
+          "-99.0",
+          "24.0"
+        ],
+        "abs_median_days": "35.0",
+        "sync_30d_pct": "47.1",
+        "sync_90d_pct": "70.6",
+        "wilcoxon_p": 0.18489322174074296,
+        "p_str": "0.18"
+      },
+      "within_90d_fixed": {
+        "n": 27,
+        "median_days": "24.0",
+        "iqr": [
+          "1.0",
+          "39.0"
+        ],
+        "abs_median_days": "27.0",
+        "sync_30d_pct": "63.0",
+        "sync_90d_pct": "100.0",
+        "wilcoxon_p": 0.0017798215456754686,
+        "p_str": "0.0018"
+      }
+    },
+    "uk_partner_switches": {
+      "rematch_90d": {
+        "n_matched": 102,
+        "same_partner_as_primary": 85,
+        "switched_partner": 15,
+        "newly_matched": 2
+      },
+      "rematch_posted": {
+        "n_matched": 51,
+        "same_partner_as_primary": 40,
+        "switched_partner": 11,
+        "newly_matched": 0
+      },
+      "rematch_created": {
+        "n_matched": 76,
+        "same_partner_as_primary": 66,
+        "switched_partner": 10,
+        "newly_matched": 0
+      }
+    },
+    "hc_partner_switches": {
+      "rematch_90d": {
+        "n_matched": 33,
+        "same_partner_as_primary": 26,
+        "switched_partner": 6,
+        "newly_matched": 1
+      },
+      "rematch_posted": {
+        "n_matched": 20,
+        "same_partner_as_primary": 17,
+        "switched_partner": 3,
+        "newly_matched": 0
+      },
+      "rematch_created": {
+        "n_matched": 17,
+        "same_partner_as_primary": 16,
+        "switched_partner": 1,
+        "newly_matched": 0
+      }
+    }
+  },
+  "a20_10_12_13_maude_audit": {
+    "non_kxk_sirt_records": [
+      {
+        "mdr_report_key": "310435",
+        "code": "IWB",
+        "event_type": "Injury"
+      },
+      {
+        "mdr_report_key": "310444",
+        "code": "IWB",
+        "event_type": "Injury"
+      },
+      {
+        "mdr_report_key": "321834",
+        "code": "IWB",
+        "event_type": "Injury"
+      },
+      {
+        "mdr_report_key": "321849",
+        "code": "IWB",
+        "event_type": "Injury"
+      },
+      {
+        "mdr_report_key": "321871",
+        "code": "IWB",
+        "event_type": "Injury"
+      },
+      {
+        "mdr_report_key": "332578",
+        "code": "IWB",
+        "event_type": "Malfunction"
+      },
+      {
+        "mdr_report_key": "332581",
+        "code": "IWB",
+        "event_type": "Malfunction"
+      },
+      {
+        "mdr_report_key": "506235",
+        "code": "KPQ",
+        "event_type": "Malfunction"
+      }
+    ],
+    "non_kxk_sirt_n": 8,
+    "logit_kxk_excl": {
+      "n": 4669,
+      "Brachy": {
+        "est_ci": "2.50 (2.06\u20133.03)",
+        "p_str": "< 0.0001",
+        "est": 2.4966822121298704,
+        "lo": 2.0590899971080057,
+        "hi": 3.0272703364692912,
+        "p": 1.3247277418448193e-20
+      },
+      "Particle": {
+        "est_ci": "1.87 (1.40\u20132.50)",
+        "p_str": "< 0.0001",
+        "est": 1.8718379896555313,
+        "lo": 1.4036373009437129,
+        "hi": 2.4962128444163976,
+        "p": 1.966756763368009e-05
+      },
+      "TPS": {
+        "est_ci": "1.03 (0.82\u20131.28)",
+        "p_str": "0.82",
+        "est": 1.025994526977648,
+        "lo": 0.8208706902934416,
+        "hi": 1.282375874587245,
+        "p": 0.8215932680065301
+      },
+      "mfr": {
+        "est_ci": "0.31 (0.26\u20130.37)",
+        "p_str": "< 0.0001",
+        "est": 0.30874957968738326,
+        "lo": 0.25633405058063347,
+        "hi": 0.3718831062092924,
+        "p": 3.3285963362237127e-35
+      },
+      "particle_share_pct": "24.9",
+      "particle_num_denom": "76/305",
+      "overall_share_pct": "17.7",
+      "overall_num_denom": "825/4669"
+    },
+    "logit_all_code_sirt_excl": {
+      "n": 4661,
+      "Brachy": {
+        "est_ci": "2.50 (2.06\u20133.03)",
+        "p_str": "< 0.0001",
+        "est": 2.4984758913526877,
+        "lo": 2.0607441599702194,
+        "hi": 3.0291881451993627,
+        "p": 1.1897952124213567e-20
+      },
+      "Particle": {
+        "est_ci": "1.81 (1.35\u20132.43)",
+        "p_str": "< 0.0001",
+        "est": 1.8080883205380882,
+        "lo": 1.347814718469859,
+        "hi": 2.425543607787329,
+        "p": 7.773531672376423e-05
+      },
+      "TPS": {
+        "est_ci": "1.03 (0.82\u20131.29)",
+        "p_str": "0.80",
+        "est": 1.0291514804534723,
+        "lo": 0.8234485180905106,
+        "hi": 1.2862404223832187,
+        "p": 0.8006054162036047
+      },
+      "mfr": {
+        "est_ci": "0.31 (0.26\u20130.38)",
+        "p_str": "< 0.0001",
+        "est": 0.3119149372139937,
+        "lo": 0.2586860495641062,
+        "hi": 0.3760965394969996,
+        "p": 2.988338867376759e-34
+      },
+      "particle_share_pct": "23.8",
+      "particle_num_denom": "71/298",
+      "overall_share_pct": "17.6",
+      "overall_num_denom": "820/4661"
+    },
+    "audit_300_exact_perm_p": 0.01838981610183898,
+    "audit_300_exact_perm_p_str": "0.018",
+    "audit_299_excl_332578": {
+      "n_reached": 13,
+      "n_total": 299,
+      "unweighted_pct": "4.3",
+      "weighted_pct": "6.8",
+      "particle_reached_str": "0/49 (0.0%)",
+      "exact_perm_p": 0.006289937100628994,
+      "exact_perm_p_str": "0.0063"
+    },
+    "audit_300_weighted_pct_verify": "7.0",
+    "death_79_reconciliation": {
+      "exact_agreement": 67,
+      "disagreements_total": 12,
+      "consensus_discordant": 11,
+      "deterministic_y90_override": 1,
+      "override_mdr_key": "981803",
+      "duplicate_user_mfr_pair_in_15": [
+        "406526 (user MedWatch, event 2000-09-02)",
+        "419190 (manufacturer follow-up, event 2000-09-02)"
+      ]
+    },
+    "malfunction_300_related_pair_in_14": [
+      "1993798 (3005594788-2011-00001)",
+      "2183824 (3005594788-2011-00028; cites related to 3005594788-2011-00001; narrative states no patient injury despite algorithmic Level 4 flag)"
+    ],
+    "corpus_3844_level0_n": 41,
+    "corpus_3844_level0_pct": "1.1",
+    "audit_300_level0_n": 2,
+    "audit_300_level0_pct": "0.7",
+    "corpus_3844_all_workflow_counts": {
+      "Treatment_Delivery_and_RV_Software": 1822,
+      "Delivery_Hardware_and_Mechanical_Systems": 511,
+      "Treatment_Planning_and_TPS_Software": 696,
+      "Imaging_Simulation_and_Contouring": 305,
+      "Brachytherapy_Applicator_and_Source_Delivery": 510
+    },
+    "corpus_reached_patient_workflow_counts": {
+      "Treatment_Delivery_and_RV_Software": 135,
+      "Delivery_Hardware_and_Mechanical_Systems": 61,
+      "Treatment_Planning_and_TPS_Software": 22,
+      "Imaging_Simulation_and_Contouring": 8,
+      "Brachytherapy_Applicator_and_Source_Delivery": 25
+    }
+  }
+}
